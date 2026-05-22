@@ -1,0 +1,12 @@
+中医妇科知识图谱论文格式与代码痕迹清理报告
+
+工作稿：C:\Users\33676\Desktop\TCM_Gynecology_KG_Thesis_reference_revision.docx
+备份：C:/Users/33676/Desktop/TCM_Gynecology_KG_Thesis_reference_revision_backup_20260511_222606.docx
+
+已完成修改：
+1. 取消正文各级标题样式加粗，并清理标题段落直接加粗：82处。
+2. 图题、表题统一设置为五号宋体、居中、非加粗：24处。
+3. 正文中程序标识、接口字段、函数名式表达改写为论文表述：27段。
+4. 数据库表、接口表和测试表中的代码式字段/路径改写为中文数据项或业务说明：306个单元格。
+
+自动扫描残留代码式标识：0处。

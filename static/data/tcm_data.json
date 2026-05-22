@@ -1,0 +1,14 @@
+{
+  "categories": {
+    "Disease": "疾病",
+    "Symptom": "症状",
+    "Syndrome": "证型",
+    "Formula": "方剂"
+  },
+  "nodes": "",
+  "edges": [
+    { "from": "d1", "to": "s1", "label": "表现为" },
+    { "from": "s1", "to": "sy1", "label": "辨证依据" },
+    { "from": "sy1", "to": "f1", "label": "推荐方剂" }
+  ]
+}

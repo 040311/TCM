@@ -1,0 +1,124 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.133:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 297-989-051
+127.0.0.1 - - [20/May/2026 13:46:48] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:46:48] "GET /api/graph/data HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:46:48] "GET /api/graph/data HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:46:48] "GET /api/entity/detail/龙血竭 HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:46:48] "GET /api/entity/detail/经行腹痛 HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:47:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:47:10] "GET /static/css/style.css?v=20260520-graph-spacious HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:47:10] "GET /static/js/graph_render.js?v=20260520-graph-spacious HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:47:10] "GET /static/js/main.js?v=20260520-qa-polish HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:47:11] "GET /api/qa/llm-defaults HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:47:11] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:47:11] "GET /api/qa/recommendations HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:47:11] "GET /api/qa/options HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:47:25] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:47:25] "GET /static/css/style.css?v=20260520-graph-spacious HTTP/1.1" 304 -
+127.0.0.1 - - [20/May/2026 13:47:25] "GET /static/js/main.js?v=20260520-qa-polish HTTP/1.1" 304 -
+127.0.0.1 - - [20/May/2026 13:47:25] "GET /static/js/graph_render.js?v=20260520-graph-spacious HTTP/1.1" 304 -
+127.0.0.1 - - [20/May/2026 13:47:25] "GET /api/qa/llm-defaults HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:47:25] "GET /api/qa/recommendations HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:47:25] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:47:25] "GET /api/qa/options HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:47:37] "GET /api/graph/data HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:49:03] "GET /api/entity/detail/炮姜 HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:49:33] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:49:33] "GET /static/js/main.js?v=20260520-qa-polish HTTP/1.1" 304 -
+127.0.0.1 - - [20/May/2026 13:49:33] "GET /static/css/style.css?v=20260520-graph-spacious HTTP/1.1" 304 -
+127.0.0.1 - - [20/May/2026 13:49:33] "GET /static/js/graph_render.js?v=20260520-graph-spacious HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:49:33] "GET /api/qa/llm-defaults HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:49:33] "GET /api/qa/recommendations HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:49:33] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:49:33] "GET /api/qa/options HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:49:33] "GET /api/graph/data HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:51:03] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:51:03] "GET /static/css/style.css?v=20260520-graph-spacious HTTP/1.1" 304 -
+127.0.0.1 - - [20/May/2026 13:51:03] "GET /static/js/main.js?v=20260520-qa-polish HTTP/1.1" 304 -
+127.0.0.1 - - [20/May/2026 13:51:03] "GET /static/js/graph_render.js?v=20260520-graph-spacious HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:51:03] "GET /api/qa/llm-defaults HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:51:03] "GET /api/qa/recommendations HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:51:03] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:51:03] "GET /api/qa/options HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:51:03] "GET /api/graph/data HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:52:30] "GET /api/entity/detail/荆芥穗 HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:52:49] "GET /api/entity/detail/荆芥穗 HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:52:49] "GET /static/images/herbs/荆芥穗.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:52:49] "GET /api/entity/detail/炮姜 HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:52:49] "GET /static/images/herbs/炮姜.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:53:09] "GET /api/entity/detail/龙血竭 HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:53:09] "GET /static/images/herbs/龙血竭.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:53:09] "GET /api/entity/detail/炮姜 HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:53:09] "GET /static/images/herbs/炮姜.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:53:09] "GET /api/entity/detail/糯稻根 HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:53:09] "GET /static/images/herbs/糯稻根.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:53:09] "GET /api/entity/detail/荆芥穗 HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:53:09] "GET /static/images/herbs/荆芥穗.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:54:02] "GET /api/entity/detail/炮姜 HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:54:55] "GET /api/graph/data HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:54:55] "GET /api/entity/detail/炮姜 HTTP/1.1" 200 -
+127.0.0.1 - - [20/May/2026 13:55:13] "GET /api/stats HTTP/1.1" 200 -
+ * Detected change in 'D:\\PythonProject\\bishe\\output\\defense_ppt\\build_defense_ppt.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 297-989-051
+ * Detected change in 'D:\\PythonProject\\bishe\\output\\defense_ppt\\build_defense_ppt.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 297-989-051
+ * Detected change in 'D:\\PythonProject\\bishe\\output\\defense_ppt\\build_defense_ppt.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 297-989-051
+ * Detected change in 'D:\\PythonProject\\bishe\\output\\defense_ppt\\build_undergrad_defense_deck.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 297-989-051
+ * Detected change in 'D:\\PythonProject\\bishe\\output\\defense_ppt\\build_undergrad_defense_deck.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 297-989-051
+127.0.0.1 - - [21/May/2026 01:51:19] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 01:51:19] "GET /static/css/style.css?v=20260520-graph-spacious HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 01:51:19] "GET /static/js/main.js?v=20260520-qa-polish HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 01:51:19] "GET /static/js/graph_render.js?v=20260520-graph-spacious HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 01:51:21] "GET /api/qa/llm-defaults HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 01:51:21] "GET /api/qa/recommendations HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 01:51:21] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 01:51:21] "GET /api/qa/options HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 01:51:23] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [21/May/2026 01:51:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 01:51:40] "GET /static/css/style.css?v=20260520-graph-spacious HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 01:51:40] "GET /static/js/main.js?v=20260520-qa-polish HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 01:51:40] "GET /static/js/graph_render.js?v=20260520-graph-spacious HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 01:51:42] "GET /api/qa/llm-defaults HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 01:51:42] "GET /api/qa/recommendations HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 01:51:42] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 01:51:42] "GET /api/qa/options HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 01:51:43] "GET /favicon.ico HTTP/1.1" 404 -
+ * Detected change in 'D:\\PythonProject\\bishe\\output\\defense_ppt\\generate_visual_assets.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 297-989-051
+ * Detected change in 'D:\\PythonProject\\bishe\\output\\defense_ppt\\build_defense_ppt.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 297-989-051
+ * Detected change in 'D:\\PythonProject\\bishe\\output\\defense_ppt\\build_defense_ppt.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 297-989-051
+ * Detected change in 'D:\\PythonProject\\bishe\\output\\defense_ppt\\build_defense_ppt.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 297-989-051
+ * Detected change in 'D:\\PythonProject\\bishe\\output\\defense_ppt\\build_defense_ppt.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 297-989-051

@@ -1,0 +1,1492 @@
+{
+  "五味子": {
+    "image_url": "/static/images/herbs/五味子.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Schisandra_chinensis_2.jpg/960px-Schisandra_chinensis_2.jpg",
+    "page_title": "五味子",
+    "page_url": "https://zh.wikipedia.org/wiki/%E4%BA%94%E5%91%B3%E5%AD%90"
+  },
+  "小茴香": {
+    "image_url": "/static/images/herbs/小茴香.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Foeniculum_vulgare_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-148.jpg",
+    "page_title": "茴香",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%8C%B4%E9%A6%99"
+  },
+  "山茱萸": {
+    "image_url": "/static/images/herbs/山茱萸.png",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Cornus_officinalis_SZ50.png/960px-Cornus_officinalis_SZ50.png",
+    "page_title": "山茱萸",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E8%8C%B1%E8%90%B8"
+  },
+  "山药": {
+    "image_url": "/static/images/herbs/山药.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/YamsatBrixtonMarket.jpg",
+    "page_title": "山藥",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E8%97%A5"
+  },
+  "干姜": {
+    "image_url": "/static/images/herbs/干姜.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Zingiber_officinale_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-146.jpg/960px-Zingiber_officinale_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-146.jpg",
+    "page_title": "薑",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%96%91"
+  },
+  "当归": {
+    "image_url": "/static/images/herbs/当归.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Chinatown_Museum_Collections_in_Binondo_34.jpg/960px-Chinatown_Museum_Collections_in_Binondo_34.jpg",
+    "page_title": "当归",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%BD%93%E5%BD%92"
+  },
+  "杜仲": {
+    "image_url": "/static/images/herbs/杜仲.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Eucommia-ulmoides.JPG/960px-Eucommia-ulmoides.JPG",
+    "page_title": "杜仲",
+    "page_url": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E4%BB%B2"
+  },
+  "红花": {
+    "image_url": "/static/images/herbs/红花.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Safflower.jpg",
+    "page_title": "红花",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E8%8A%B1"
+  },
+  "人参": {
+    "image_url": "/static/images/herbs/人参.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Ginsengpflanze.jpg/960px-Ginsengpflanze.jpg",
+    "page_title": "人蔘",
+    "page_url": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E8%94%98"
+  },
+  "半夏": {
+    "image_url": "/static/images/herbs/半夏.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Puanh_ghrah_hrua.jpg",
+    "page_title": "半夏",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%8D%8A%E5%A4%8F"
+  },
+  "木通": {
+    "image_url": "/static/images/herbs/木通.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Clematis_armandi_140-8587.jpg/960px-Clematis_armandi_140-8587.jpg",
+    "page_title": "小木通",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E6%9C%A8%E9%80%9A"
+  },
+  "枸杞": {
+    "image_url": "/static/images/herbs/枸杞.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Lycium_chinense%28siamak_sabet%29_%282%29.jpg/960px-Lycium_chinense%28siamak_sabet%29_%282%29.jpg",
+    "page_title": "枸杞",
+    "page_url": "https://zh.wikipedia.org/wiki/%E6%9E%B8%E6%9D%9E"
+  },
+  "桂枝": {
+    "image_url": "/static/images/herbs/桂枝.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Ground_Cinnamon_Powder_and_a_Cinnamon_Stick.jpg/960px-Ground_Cinnamon_Powder_and_a_Cinnamon_Stick.jpg",
+    "page_title": "桂皮",
+    "page_url": "https://zh.wikipedia.org/wiki/%E6%A1%82%E7%9A%AE"
+  },
+  "白芍": {
+    "image_url": "/static/images/herbs/白芍.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Lactiflora1b.UME.jpg/960px-Lactiflora1b.UME.jpg",
+    "page_title": "芍药",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%8A%8D%E8%8D%AF"
+  },
+  "枳壳": {
+    "image_url": "/static/images/herbs/枳壳.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Poncirus_trifoliata1.jpg",
+    "page_title": "枳",
+    "page_url": "https://zh.wikipedia.org/wiki/%E6%9E%B3"
+  },
+  "栀子": {
+    "image_url": "/static/images/herbs/栀子.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Gardenia_jasminoides1MTFL.jpg",
+    "page_title": "栀子",
+    "page_url": "https://zh.wikipedia.org/wiki/%E6%A0%80%E5%AD%90"
+  },
+  "橘皮": {
+    "image_url": "/static/images/herbs/橘皮.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/PRC_Xinhui_Mandarin_orange_peels_a.jpg",
+    "page_title": "陳皮",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%99%B3%E7%9A%AE"
+  },
+  "没药": {
+    "image_url": "/static/images/herbs/没药.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Myrrh.JPG/960px-Myrrh.JPG",
+    "page_title": "沒藥",
+    "page_url": "https://zh.wikipedia.org/wiki/%E6%B2%92%E8%97%A5"
+  },
+  "炙甘草": {
+    "image_url": "/static/images/herbs/炙甘草.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Glycyrrhizauralensis.jpg/960px-Glycyrrhizauralensis.jpg",
+    "page_title": "甘草",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%94%98%E8%8D%89"
+  },
+  "甘草": {
+    "image_url": "/static/images/herbs/甘草.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Glycyrrhizauralensis.jpg/960px-Glycyrrhizauralensis.jpg",
+    "page_title": "甘草",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%94%98%E8%8D%89"
+  },
+  "生地": {
+    "image_url": "/static/images/herbs/生地.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/The_flower_of_Rehmannia_glutinosa.JPG/960px-The_flower_of_Rehmannia_glutinosa.JPG",
+    "page_title": "地黃",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E9%BB%83"
+  },
+  "陈皮": {
+    "image_url": "/static/images/herbs/陈皮.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/PRC_Xinhui_Mandarin_orange_peels_a.jpg",
+    "page_title": "陳皮",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%99%B3%E7%9A%AE"
+  },
+  "丹皮": {
+    "image_url": "/static/images/herbs/丹皮.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Crataegus_pinnatifida_kz01.jpg/960px-Crataegus_pinnatifida_kz01.jpg",
+    "page_title": "山楂",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%A5%82",
+    "source_site": "zh.wikipedia.org"
+  },
+  "乌药": {
+    "image_url": "/static/images/herbs/乌药.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Lindera_aggregata1.jpg/960px-Lindera_aggregata1.jpg",
+    "page_title": "乌药",
+    "page_url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E8%8D%AF",
+    "source_site": "zh.wikipedia.org"
+  },
+  "大枣": {
+    "image_url": "/static/images/herbs/大枣.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Ziziphus_zizyphus_foliage.jpg/960px-Ziziphus_zizyphus_foliage.jpg",
+    "page_title": "枣",
+    "page_url": "https://zh.wikipedia.org/wiki/%E6%9E%A3",
+    "source_site": "zh.wikipedia.org"
+  },
+  "川芎": {
+    "image_url": "/static/images/herbs/川芎.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/%E9%B8%A1%E8%A1%80%E8%97%A4%E9%A5%AE%E7%89%871.jpg/960px-%E9%B8%A1%E8%A1%80%E8%97%A4%E9%A5%AE%E7%89%871.jpg",
+    "page_title": "鸡血藤",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%B8%A1%E8%A1%80%E8%97%A4",
+    "source_site": "zh.wikipedia.org"
+  },
+  "桃仁": {
+    "image_url": "/static/images/herbs/桃仁.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nectarine_Fruit_Development.jpg/960px-Nectarine_Fruit_Development.jpg",
+    "page_title": "桃",
+    "page_url": "https://zh.wikipedia.org/wiki/%E6%A1%83",
+    "source_site": "zh.wikipedia.org"
+  },
+  "桑寄生": {
+    "image_url": "/static/images/herbs/桑寄生.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/MorusAlba.jpg/960px-MorusAlba.jpg",
+    "page_title": "桑树",
+    "page_url": "https://zh.wikipedia.org/wiki/%E6%A1%91%E6%A0%91",
+    "source_site": "zh.wikipedia.org"
+  },
+  "桑螵蛸": {
+    "image_url": "/static/images/herbs/桑螵蛸.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Chapulines.jpg/960px-Chapulines.jpg",
+    "page_title": "食用昆蟲",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%A3%9F%E7%94%A8%E6%98%86%E8%9F%B2",
+    "source_site": "zh.wikipedia.org"
+  },
+  "泽泻": {
+    "image_url": "/static/images/herbs/泽泻.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/AlismaPlant1.jpg/960px-AlismaPlant1.jpg",
+    "page_title": "泽泻",
+    "page_url": "https://zh.wikipedia.org/wiki/%E6%B3%BD%E6%B3%BB",
+    "source_site": "zh.wikipedia.org"
+  },
+  "熟地": {
+    "image_url": "/static/images/herbs/熟地.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/The_flower_of_Rehmannia_glutinosa.JPG/960px-The_flower_of_Rehmannia_glutinosa.JPG",
+    "page_title": "地黃",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E9%BB%83",
+    "source_site": "zh.wikipedia.org"
+  },
+  "生姜": {
+    "image_url": "/static/images/herbs/生姜.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Ginger_rhizome.jpg/960px-Ginger_rhizome.jpg",
+    "page_title": "生薑",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%94%9F%E8%96%91",
+    "source_site": "zh.wikipedia.org"
+  },
+  "白术": {
+    "image_url": "/static/images/herbs/白术.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Baizhu_roots.jpg/960px-Baizhu_roots.jpg",
+    "page_title": "白术",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E6%9C%AF",
+    "source_site": "zh.wikipedia.org"
+  },
+  "白蒺藜": {
+    "image_url": "/static/images/herbs/白蒺藜.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Tribulus_terrestris_%28Family_Zygophyllaceae%29.jpg/960px-Tribulus_terrestris_%28Family_Zygophyllaceae%29.jpg",
+    "page_title": "蒺藜",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%92%BA%E8%97%9C",
+    "source_site": "zh.wikipedia.org"
+  },
+  "知母": {
+    "image_url": "/static/images/herbs/知母.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Anemarrhena_asphodeloides_%2814945496940%29.jpg/960px-Anemarrhena_asphodeloides_%2814945496940%29.jpg",
+    "page_title": "知母 (植物)",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%9F%A5%E6%AF%8D_(%E6%A4%8D%E7%89%A9)",
+    "source_site": "zh.wikipedia.org"
+  },
+  "砂仁": {
+    "image_url": "/static/images/herbs/砂仁.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Amomum_villosum_-_Hong_Kong_Botanical_Garden_-_IMG_9580.JPG/960px-Amomum_villosum_-_Hong_Kong_Botanical_Garden_-_IMG_9580.JPG",
+    "page_title": "砂仁",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%A0%82%E4%BB%81",
+    "source_site": "zh.wikipedia.org"
+  },
+  "竹茹": {
+    "image_url": "/static/images/herbs/竹茹.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Phyllostachys_Glauca_%27Yunzhu%27_in_flower.jpg",
+    "page_title": "淡竹",
+    "page_url": "https://zh.wikipedia.org/wiki/%E6%B7%A1%E7%AB%B9",
+    "source_site": "zh.wikipedia.org"
+  },
+  "紫菀茸": {
+    "image_url": "/static/images/herbs/紫菀茸.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Aster-alpinus.JPG",
+    "page_title": "紫菀屬",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%B4%AB%E8%8F%80%E5%B1%AC",
+    "source_site": "zh.wikipedia.org"
+  },
+  "续断": {
+    "image_url": "/static/images/herbs/续断.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Dipsacus_asper_%289392158424%29.jpg/960px-Dipsacus_asper_%289392158424%29.jpg",
+    "page_title": "川续断",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%B7%9D%E7%BB%AD%E6%96%AD",
+    "source_site": "zh.wikipedia.org"
+  },
+  "肉桂": {
+    "image_url": "/static/images/herbs/肉桂.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Cinnamomum_aromaticum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-039_cropped.jpg",
+    "page_title": "肉桂",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%82%89%E6%A1%82",
+    "source_site": "zh.wikipedia.org"
+  },
+  "肉苁蓉": {
+    "image_url": "/static/images/herbs/肉苁蓉.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/2017-07-22_Cistanche_deserticola_anagoria.jpg/960px-2017-07-22_Cistanche_deserticola_anagoria.jpg",
+    "page_title": "肉蓯蓉",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%82%89%E8%93%AF%E8%93%89",
+    "source_site": "zh.wikipedia.org"
+  },
+  "苍术": {
+    "image_url": "/static/images/herbs/苍术.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/%E3%83%9B%E3%82%BD%E3%83%90%E3%82%AA%E3%82%B1%E3%83%A92.JPG/960px-%E3%83%9B%E3%82%BD%E3%83%90%E3%82%AA%E3%82%B1%E3%83%A92.JPG",
+    "page_title": "苍术",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%8B%8D%E6%9C%AF",
+    "source_site": "zh.wikipedia.org"
+  },
+  "茯神": {
+    "image_url": "/static/images/herbs/茯神.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Pepper_-_Flora_Sinensis_1656_%282950795%29.jpg/960px-Pepper_-_Flora_Sinensis_1656_%282950795%29.jpg",
+    "page_title": "茯苓",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%8C%AF%E8%8B%93",
+    "source_site": "zh.wikipedia.org"
+  },
+  "茯苓": {
+    "image_url": "/static/images/herbs/茯苓.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Pepper_-_Flora_Sinensis_1656_%282950795%29.jpg/960px-Pepper_-_Flora_Sinensis_1656_%282950795%29.jpg",
+    "page_title": "茯苓",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%8C%AF%E8%8B%93",
+    "source_site": "zh.wikipedia.org"
+  },
+  "菟丝子": {
+    "image_url": "/static/images/herbs/菟丝子.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Cuscuta_chinensis_02.JPG/960px-Cuscuta_chinensis_02.JPG",
+    "page_title": "菟絲",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%8F%9F%E7%B5%B2",
+    "source_site": "zh.wikipedia.org"
+  },
+  "附子": {
+    "image_url": "/static/images/herbs/附子.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Aconitum_carmichaelli_%27arendsii%27_27-10-2005_16.09.36.JPG/960px-Aconitum_carmichaelli_%27arendsii%27_27-10-2005_16.09.36.JPG",
+    "page_title": "烏頭",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%83%8F%E9%A0%AD",
+    "source_site": "zh.wikipedia.org"
+  },
+  "香附": {
+    "image_url": "/static/images/herbs/香附.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Nutgrass_Cyperus_rotundus02.jpg",
+    "page_title": "香附子",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%A6%99%E9%99%84%E5%AD%90",
+    "source_site": "zh.wikipedia.org"
+  },
+  "鹿茸": {
+    "image_url": "/static/images/herbs/鹿茸.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%D0%9F%D0%B0%D0%BD%D1%82%D1%8B.jpg",
+    "page_title": "鹿茸",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E8%8C%B8",
+    "source_site": "zh.wikipedia.org"
+  },
+  "黄柏": {
+    "image_url": "/static/images/herbs/黄柏.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Phellodendron_amurense0.jpg",
+    "page_title": "黃檗",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%BB%83%E6%AA%97",
+    "source_site": "zh.wikipedia.org"
+  },
+  "龙眼肉": {
+    "image_url": "/static/images/herbs/龙眼肉.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Dimocarpus_longan_fruits.jpg/960px-Dimocarpus_longan_fruits.jpg",
+    "page_title": "龙眼",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E7%9C%BC",
+    "source_site": "zh.wikipedia.org"
+  },
+  "龙胆草": {
+    "image_url": "/static/images/herbs/龙胆草.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Gentiana_scabra2.jpg/960px-Gentiana_scabra2.jpg",
+    "page_title": "龙胆",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E8%83%86",
+    "source_site": "zh.wikipedia.org"
+  },
+  "五灵脂": {
+    "image_url": "/static/images/herbs/五灵脂.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00527.jpg",
+    "page_title": "五灵脂药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E4%BA%94%E7%81%B5%E8%84%82&lang=chs&sort=name_chi&herb_id=D00527",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "延胡索": {
+    "image_url": "/static/images/herbs/延胡索.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00615.jpg",
+    "page_title": "延胡索药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E5%BB%B6%E8%83%A1%E7%B4%A2&lang=chs&sort=name_chi&herb_id=D00615",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "木香": {
+    "image_url": "/static/images/herbs/木香.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00624.jpg",
+    "page_title": "木香药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E6%9C%A8%E9%A6%99&lang=chs&sort=name_chi&herb_id=D00624",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "柴胡": {
+    "image_url": "/static/images/herbs/柴胡.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D1%83%D1%88%D0%BA%D0%B0_%D0%BA%D0%BE%D0%B7%D0%B5%D0%BB%D0%B5%D1%86%D0%B5%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0%D1%8F_KR_01.jpg/960px-%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D1%83%D1%88%D0%BA%D0%B0_%D0%BA%D0%BE%D0%B7%D0%B5%D0%BB%D0%B5%D1%86%D0%B5%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0%D1%8F_KR_01.jpg",
+    "page_title": "红柴胡",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E6%9F%B4%E8%83%A1",
+    "source_site": "zh.wikipedia.org"
+  },
+  "潼蒺藜": {
+    "image_url": "/static/images/herbs/潼蒺藜.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Astragalusholmgreniorum.jpg",
+    "page_title": "Astragalusholmgreniorum.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Astragalusholmgreniorum.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "煨姜": {
+    "image_url": "/static/images/herbs/煨姜.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Ginger_rhizome.jpg/960px-Ginger_rhizome.jpg",
+    "page_title": "煨姜（姜根参考图）",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%94%9F%E8%96%91",
+    "source_site": "zh.wikipedia.org"
+  },
+  "蒲黄": {
+    "image_url": "/static/images/herbs/蒲黄.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00475.jpg",
+    "page_title": "蒲黄药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E8%92%B2%E9%BB%84&lang=chs&sort=name_chi&herb_id=D00475",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "薄荷": {
+    "image_url": "/static/images/herbs/薄荷.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Mentha_canadensis.jpg/960px-Mentha_canadensis.jpg",
+    "page_title": "薄荷",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%96%84%E8%8D%B7",
+    "source_site": "zh.wikipedia.org"
+  },
+  "赤芍": {
+    "image_url": "/static/images/herbs/赤芍.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Paeonia_anomala_subsp._veitchii_BG_Meise_38327.JPG/960px-Paeonia_anomala_subsp._veitchii_BG_Meise_38327.JPG",
+    "page_title": "川赤芍",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%B7%9D%E8%B5%A4%E8%8A%8D",
+    "source_site": "zh.wikipedia.org"
+  },
+  "车前子": {
+    "image_url": "/static/images/herbs/车前子.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/%E7%8E%89%E6%9E%97%E4%B8%AD%E8%8D%AF%E6%B8%AF%E5%86%85%E6%99%AF-%E8%BD%A6%E5%89%8D%E5%AD%90_-_panoramio.jpg/960px-%E7%8E%89%E6%9E%97%E4%B8%AD%E8%8D%AF%E6%B8%AF%E5%86%85%E6%99%AF-%E8%BD%A6%E5%89%8D%E5%AD%90_-_panoramio.jpg",
+    "page_title": "玉林中药港内景-车前子 - panoramio.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:%E7%8E%89%E6%9E%97%E4%B8%AD%E8%8D%AF%E6%B8%AF%E5%86%85%E6%99%AF-%E8%BD%A6%E5%89%8D%E5%AD%90_-_panoramio.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "远志": {
+    "image_url": "/static/images/herbs/远志.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Polygala_elongata_in_Talakona%2C_AP_I_IMG_8388.jpg",
+    "page_title": "远志",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%BF%9C%E5%BF%97",
+    "source_site": "zh.wikipedia.org"
+  },
+  "酸枣仁": {
+    "image_url": "/static/images/herbs/酸枣仁.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Spine_date_seeds_%282%29.jpg/960px-Spine_date_seeds_%282%29.jpg",
+    "page_title": "酸枣仁",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%85%B8%E6%9E%A3%E4%BB%81",
+    "source_site": "zh.wikipedia.org"
+  },
+  "阿胶": {
+    "image_url": "/static/images/herbs/阿胶.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Ejiao.JPG/960px-Ejiao.JPG",
+    "page_title": "阿胶",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%83%B6",
+    "source_site": "zh.wikipedia.org"
+  },
+  "黄芩": {
+    "image_url": "/static/images/herbs/黄芩.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Scutellaria_baicalensis_flowers.jpg",
+    "page_title": "黄芩",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E8%8A%A9",
+    "source_site": "zh.wikipedia.org"
+  },
+  "黄芪": {
+    "image_url": "/static/images/herbs/黄芪.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Astragalus_membranaceus.jpg",
+    "page_title": "黄芪",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E8%8A%AA",
+    "source_site": "zh.wikipedia.org"
+  },
+  "黑芥穗": {
+    "image_url": "/static/images/herbs/黑芥穗.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Schizonepeta_multifida_1.jpg",
+    "page_title": "Schizonepeta",
+    "page_url": "https://en.wikipedia.org/wiki/Schizonepeta",
+    "source_site": "en.wikipedia.org"
+  },
+  "三棱": {
+    "image_url": "/static/images/herbs/三棱.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Schoenoplectus_triqueter3.jpg/960px-Schoenoplectus_triqueter3.jpg",
+    "page_title": "三棱水葱",
+    "page_url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E6%A3%B1%E6%B0%B4%E8%91%B1",
+    "source_site": "zh.wikipedia.org"
+  },
+  "丝瓜络": {
+    "image_url": "/static/images/herbs/丝瓜络.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Loofah_sponge_%282%29.jpg/960px-Loofah_sponge_%282%29.jpg",
+    "page_title": "丝瓜络",
+    "page_url": "https://zh.wikipedia.org/wiki/%E4%B8%9D%E7%93%9C%E7%BB%9C",
+    "source_site": "zh.wikipedia.org"
+  },
+  "丹参": {
+    "image_url": "/static/images/herbs/丹参.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Gardenology.org-IMG_2926_rbgs11jan.jpg/960px-Gardenology.org-IMG_2926_rbgs11jan.jpg",
+    "page_title": "丹参",
+    "page_url": "https://zh.wikipedia.org/wiki/%E4%B8%B9%E5%8F%82",
+    "source_site": "zh.wikipedia.org"
+  },
+  "乌梅": {
+    "image_url": "/static/images/herbs/乌梅.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/The_Names_of_Tomatoes_in_Chinese_Dialects.pdf/page1-960px-The_Names_of_Tomatoes_in_Chinese_Dialects.pdf.jpg",
+    "page_title": "The Names of Tomatoes in Chinese Dialects.pdf",
+    "page_url": "https://commons.wikimedia.org/wiki/File:The_Names_of_Tomatoes_in_Chinese_Dialects.pdf",
+    "source_site": "commons.wikimedia.org"
+  },
+  "乳香": {
+    "image_url": "/static/images/herbs/乳香.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Frankincense.JPG/960px-Frankincense.JPG",
+    "page_title": "乳香",
+    "page_url": "https://zh.wikipedia.org/wiki/%E4%B9%B3%E9%A6%99",
+    "source_site": "zh.wikipedia.org"
+  },
+  "人参叶": {
+    "image_url": "/static/images/herbs/人参叶.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Ginseng_oolong_%E7%83%8F%E9%BE%8D.jpg/960px-Ginseng_oolong_%E7%83%8F%E9%BE%8D.jpg",
+    "page_title": "Ginseng oolong 烏龍.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Ginseng_oolong_%E7%83%8F%E9%BE%8D.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "仙茅": {
+    "image_url": "/static/images/herbs/仙茅.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Curculigo_orchioides.jpg",
+    "page_title": "仙茅",
+    "page_url": "https://zh.wikipedia.org/wiki/%E4%BB%99%E8%8C%85",
+    "source_site": "zh.wikipedia.org"
+  },
+  "仙鹤草": {
+    "image_url": "/static/images/herbs/仙鹤草.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Agrimonia_pilosa.jpg",
+    "page_title": "Agrimonia pilosa",
+    "page_url": "https://en.wikipedia.org/wiki/Agrimonia_pilosa",
+    "source_site": "en.wikipedia.org"
+  },
+  "佩兰": {
+    "image_url": "/static/images/herbs/佩兰.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/C%C3%A2y_M%E1%BA%A7n_t%C6%B0%E1%BB%9Bi_%28Eupatorium_fortunei%29_2.JPG/960px-C%C3%A2y_M%E1%BA%A7n_t%C6%B0%E1%BB%9Bi_%28Eupatorium_fortunei%29_2.JPG",
+    "page_title": "佩兰 (植物)",
+    "page_url": "https://zh.wikipedia.org/wiki/%E4%BD%A9%E5%85%B0_(%E6%A4%8D%E7%89%A9)",
+    "source_site": "zh.wikipedia.org"
+  },
+  "僵蚕": {
+    "image_url": "/static/images/herbs/僵蚕.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Pairedmoths.jpg",
+    "page_title": "僵蚕",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%83%B5%E8%9A%95",
+    "source_site": "zh.wikipedia.org"
+  },
+  "党参": {
+    "image_url": "/static/images/herbs/党参.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Codonopsis_pilosula_flowers.jpg",
+    "page_title": "Codonopsis pilosula flowers.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Codonopsis_pilosula_flowers.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "全蝎": {
+    "image_url": "/static/images/herbs/全蝎.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Mesobuthus_martensii_%28283%29.jpg/960px-Mesobuthus_martensii_%28283%29.jpg",
+    "page_title": "Olivierus martensii",
+    "page_url": "https://en.wikipedia.org/wiki/Olivierus_martensii",
+    "source_site": "en.wikipedia.org"
+  },
+  "六神曲": {
+    "image_url": "/static/images/herbs/六神曲.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/NLC511-13050356-65357_%E7%A5%9E%E6%9B%B2.pdf/page1-960px-NLC511-13050356-65357_%E7%A5%9E%E6%9B%B2.pdf.jpg",
+    "page_title": "NLC511-13050356-65357 神曲.pdf",
+    "page_url": "https://commons.wikimedia.org/wiki/File:NLC511-13050356-65357_%E7%A5%9E%E6%9B%B2.pdf",
+    "source_site": "commons.wikimedia.org"
+  },
+  "冬瓜子": {
+    "image_url": "/static/images/herbs/冬瓜子.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Winter_melon_seed.jpg",
+    "page_title": "Winter melon seed.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Winter_melon_seed.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "北沙参": {
+    "image_url": "/static/images/herbs/北沙参.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Glehnia_littoralis.jpg/960px-Glehnia_littoralis.jpg",
+    "page_title": "Glehnia",
+    "page_url": "https://en.wikipedia.org/wiki/Glehnia",
+    "source_site": "en.wikipedia.org"
+  },
+  "千里光": {
+    "image_url": "/static/images/herbs/千里光.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Senecio_angulatus_blooms.jpg/960px-Senecio_angulatus_blooms.jpg",
+    "page_title": "Senecio angulatus blooms.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Senecio_angulatus_blooms.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "升麻": {
+    "image_url": "/static/images/herbs/升麻.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Actaea_simplex_in_Mount_Ibuki_f2_2011-08-28.jpg/960px-Actaea_simplex_in_Mount_Ibuki_f2_2011-08-28.jpg",
+    "page_title": "单穗升麻",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%8D%95%E7%A9%97%E5%8D%87%E9%BA%BB",
+    "source_site": "zh.wikipedia.org"
+  },
+  "厚朴": {
+    "image_url": "/static/images/herbs/厚朴.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Magnolia_officinalis_habit.jpg/960px-Magnolia_officinalis_habit.jpg",
+    "page_title": "厚朴",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%8E%9A%E6%9C%B4",
+    "source_site": "zh.wikipedia.org"
+  },
+  "合欢皮": {
+    "image_url": "/static/images/herbs/合欢皮.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Starr_080531-4752_Albizia_lebbeck.jpg/960px-Starr_080531-4752_Albizia_lebbeck.jpg",
+    "page_title": "Albizia lebbeck",
+    "page_url": "https://en.wikipedia.org/wiki/Albizia_lebbeck",
+    "source_site": "en.wikipedia.org"
+  },
+  "土茯苓": {
+    "image_url": "/static/images/herbs/土茯苓.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Smilax_aspera.jpg",
+    "page_title": "Smilax",
+    "page_url": "https://en.wikipedia.org/wiki/Smilax",
+    "source_site": "en.wikipedia.org"
+  },
+  "地榆": {
+    "image_url": "/static/images/herbs/地榆.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Sanguisorba_officinalis.jpg",
+    "page_title": "地榆",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E6%A6%86",
+    "source_site": "zh.wikipedia.org"
+  },
+  "地肤子": {
+    "image_url": "/static/images/herbs/地肤子.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Kochia_aka_Fire_bush_7128.JPG/960px-Kochia_aka_Fire_bush_7128.JPG",
+    "page_title": "Bassia scoparia",
+    "page_url": "https://en.wikipedia.org/wiki/Bassia_scoparia",
+    "source_site": "en.wikipedia.org"
+  },
+  "地龙": {
+    "image_url": "/static/images/herbs/地龙.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/%E7%B1%B3%E7%94%B8%E5%9C%B0%E9%BE%99_2026-05-04_04.jpg/960px-%E7%B1%B3%E7%94%B8%E5%9C%B0%E9%BE%99_2026-05-04_04.jpg",
+    "page_title": "米甸地龙 2026-05-04 04.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:%E7%B1%B3%E7%94%B8%E5%9C%B0%E9%BE%99_2026-05-04_04.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "夏枯草": {
+    "image_url": "/static/images/herbs/夏枯草.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Prunella-vulgaris.jpg",
+    "page_title": "夏枯草",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%A4%8F%E6%9E%AF%E8%8D%89",
+    "source_site": "zh.wikipedia.org"
+  },
+  "大血藤": {
+    "image_url": "/static/images/herbs/大血藤.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/%E5%A4%A7%E8%A1%80%E8%97%A4%E9%A5%AE%E7%89%87.jpg/960px-%E5%A4%A7%E8%A1%80%E8%97%A4%E9%A5%AE%E7%89%87.jpg",
+    "page_title": "大血藤",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%A1%80%E8%97%A4",
+    "source_site": "zh.wikipedia.org"
+  },
+  "天麻": {
+    "image_url": "/static/images/herbs/天麻.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Gastrodia_elata_1.JPG/960px-Gastrodia_elata_1.JPG",
+    "page_title": "天麻",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E9%BA%BB",
+    "source_site": "zh.wikipedia.org"
+  },
+  "太子参": {
+    "image_url": "/static/images/herbs/太子参.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Pseudostellaria_heterophylla_1.JPG/960px-Pseudostellaria_heterophylla_1.JPG",
+    "page_title": "Pseudostellaria heterophylla 1.JPG",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Pseudostellaria_heterophylla_1.JPG",
+    "source_site": "commons.wikimedia.org"
+  },
+  "女贞子": {
+    "image_url": "/static/images/herbs/女贞子.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/FloweringLigustrumLucidumTree.jpg/960px-FloweringLigustrumLucidumTree.jpg",
+    "page_title": "FloweringLigustrumLucidumTree.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:FloweringLigustrumLucidumTree.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "山楂": {
+    "image_url": "/static/images/herbs/山楂.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Crataegus_pinnatifida_kz01.jpg/960px-Crataegus_pinnatifida_kz01.jpg",
+    "page_title": "山楂",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%A5%82",
+    "source_site": "zh.wikipedia.org"
+  },
+  "川牛膝": {
+    "image_url": "/static/images/herbs/川牛膝.png",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Cyathulae_Radix.webp/960px-Cyathulae_Radix.webp.png",
+    "page_title": "Cyathula officinalis",
+    "page_url": "https://en.wikipedia.org/wiki/Cyathula_officinalis",
+    "source_site": "en.wikipedia.org"
+  },
+  "巴戟天": {
+    "image_url": "/static/images/herbs/巴戟天.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Dried_morinda_officinale.jpg/960px-Dried_morinda_officinale.jpg",
+    "page_title": "Dried morinda officinale.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Dried_morinda_officinale.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "忍冬藤": {
+    "image_url": "/static/images/herbs/忍冬藤.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Lonicera_japonica_%27hall%27s_prolific%27._14-06-2020_%28d.j.b.%29_01.jpg/960px-Lonicera_japonica_%27hall%27s_prolific%27._14-06-2020_%28d.j.b.%29_01.jpg",
+    "page_title": "Lonicera japonica 'hall's prolific'. 14-06-2020 (d.j.b.) 01.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Lonicera_japonica_%27hall%27s_prolific%27._14-06-2020_(d.j.b.)_01.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "昆布": {
+    "image_url": "/static/images/herbs/昆布.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Dasima_2.jpg/960px-Dasima_2.jpg",
+    "page_title": "Saccharina japonica",
+    "page_url": "https://en.wikipedia.org/wiki/Saccharina_japonica",
+    "source_site": "en.wikipedia.org"
+  },
+  "月季花": {
+    "image_url": "/static/images/herbs/月季花.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Rosa_chinensis_01.JPG/960px-Rosa_chinensis_01.JPG",
+    "page_title": "Rosa chinensis 01.JPG",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Rosa_chinensis_01.JPG",
+    "source_site": "commons.wikimedia.org"
+  },
+  "木瓜": {
+    "image_url": "/static/images/herbs/木瓜.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Carica_papaya_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-028.jpg",
+    "page_title": "番木瓜",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%95%AA%E6%9C%A8%E7%93%9C",
+    "source_site": "zh.wikipedia.org"
+  },
+  "枳实": {
+    "image_url": "/static/images/herbs/枳实.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Mandarin_Oranges_%28Citrus_Reticulata%29.jpg/960px-Mandarin_Oranges_%28Citrus_Reticulata%29.jpg",
+    "page_title": "Mandarin Oranges (Citrus Reticulata).jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Mandarin_Oranges_(Citrus_Reticulata).jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "枸杞子": {
+    "image_url": "/static/images/herbs/枸杞子.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Lycium_barbarum_-_Wolfberries_China_7-05.jpg/960px-Lycium_barbarum_-_Wolfberries_China_7-05.jpg",
+    "page_title": "Lycium barbarum",
+    "page_url": "https://en.wikipedia.org/wiki/Lycium_barbarum",
+    "source_site": "en.wikipedia.org"
+  },
+  "柏子仁": {
+    "image_url": "/static/images/herbs/柏子仁.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Platycladus_orientalis_MHNT.BOT.2007.52.7.jpg/960px-Platycladus_orientalis_MHNT.BOT.2007.52.7.jpg",
+    "page_title": "Platycladus orientalis MHNT.BOT.2007.52.7.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Platycladus_orientalis_MHNT.BOT.2007.52.7.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "桑椹": {
+    "image_url": "/static/images/herbs/桑椹.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Morus_alba_%28White_mulberry%29.jpg/960px-Morus_alba_%28White_mulberry%29.jpg",
+    "page_title": "Morus alba (White mulberry).jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Morus_alba_(White_mulberry).jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "桔梗": {
+    "image_url": "/static/images/herbs/桔梗.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Weller_Nurseries_Co.%2C_Inc.%2C_growers_and_distributors_of_Weller%27s_perennials_with_that_wonderful_root_system_-_exclusively_for_department_stores%2C_general_chain_and_hardware_stores%2C_flower_shops._%28IA_CAT31350475%29.pdf/page1-960px-thumbnail.pdf.jpg",
+    "page_title": "Weller Nurseries Co., Inc., growers and distributors of Weller's perennials with that wonderful root system - exclusively for department stores, general chain and hardware stores, flower shops. (IA CAT31350475).pdf",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Weller_Nurseries_Co.,_Inc.,_growers_and_distributors_of_Weller%27s_perennials_with_that_wonderful_root_system_-_exclusively_for_department_stores,_general_chain_and_hardware_stores,_flower_shops._(IA_CAT31350475).pdf",
+    "source_site": "commons.wikimedia.org"
+  },
+  "槐花": {
+    "image_url": "/static/images/herbs/槐花.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Desmodium_caudatum_Db130070.jpg/960px-Desmodium_caudatum_Db130070.jpg",
+    "page_title": "小槐花",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E6%A7%90%E8%8A%B1",
+    "source_site": "zh.wikipedia.org"
+  },
+  "橘核": {
+    "image_url": "/static/images/herbs/橘核.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Citrus_unshiu_20101127_c.jpg/960px-Citrus_unshiu_20101127_c.jpg",
+    "page_title": "Citrus unshiu",
+    "page_url": "https://en.wikipedia.org/wiki/Citrus_unshiu",
+    "source_site": "en.wikipedia.org"
+  },
+  "水蛭": {
+    "image_url": "/static/images/herbs/水蛭.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Leech-china.JPG/960px-Leech-china.JPG",
+    "page_title": "Leech-china.JPG",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Leech-china.JPG",
+    "source_site": "commons.wikimedia.org"
+  },
+  "泽兰": {
+    "image_url": "/static/images/herbs/泽兰.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/%E6%B3%BD%E5%85%B0%E8%8B%91_-_panoramio.jpg/960px-%E6%B3%BD%E5%85%B0%E8%8B%91_-_panoramio.jpg",
+    "page_title": "泽兰苑 - panoramio.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:%E6%B3%BD%E5%85%B0%E8%8B%91_-_panoramio.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "浙贝母": {
+    "image_url": "/static/images/herbs/浙贝母.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Fritillaria_thunbergii.jpg/960px-Fritillaria_thunbergii.jpg",
+    "page_title": "浙贝母",
+    "page_url": "https://zh.wikipedia.org/wiki/%E6%B5%99%E8%B4%9D%E6%AF%8D",
+    "source_site": "zh.wikipedia.org"
+  },
+  "浮小麦": {
+    "image_url": "/static/images/herbs/浮小麦.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Spring_Wheat._Triticum_%C3%86stivum_%28IA_jstor-30072028%29.pdf/page1-960px-Spring_Wheat._Triticum_%C3%86stivum_%28IA_jstor-30072028%29.pdf.jpg",
+    "page_title": "Spring Wheat. Triticum Æstivum (IA jstor-30072028).pdf",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Spring_Wheat._Triticum_%C3%86stivum_(IA_jstor-30072028).pdf",
+    "source_site": "commons.wikimedia.org"
+  },
+  "海螵蛸": {
+    "image_url": "/static/images/herbs/海螵蛸.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Cuttlefish-Cuttlebone2.jpg/960px-Cuttlefish-Cuttlebone2.jpg",
+    "page_title": "Cuttlebone",
+    "page_url": "https://en.wikipedia.org/wiki/Cuttlebone",
+    "source_site": "en.wikipedia.org"
+  },
+  "淫羊藿": {
+    "image_url": "/static/images/herbs/淫羊藿.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Elfenblume_%28Epimedium_x_versicolor%29.jpg/960px-Elfenblume_%28Epimedium_x_versicolor%29.jpg",
+    "page_title": "淫羊藿属",
+    "page_url": "https://zh.wikipedia.org/wiki/%E6%B7%AB%E7%BE%8A%E8%97%BF%E5%B1%9E",
+    "source_site": "zh.wikipedia.org"
+  },
+  "火麻仁": {
+    "image_url": "/static/images/herbs/火麻仁.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Hempseeds.jpg/960px-Hempseeds.jpg",
+    "page_title": "火麻仁",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%81%AB%E9%BA%BB%E4%BB%81",
+    "source_site": "zh.wikipedia.org"
+  },
+  "灯心草": {
+    "image_url": "/static/images/herbs/灯心草.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Juncus_effuses.jpg/960px-Juncus_effuses.jpg",
+    "page_title": "灯心草",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%81%AF%E5%BF%83%E8%8D%89",
+    "source_site": "zh.wikipedia.org"
+  },
+  "牛膝": {
+    "image_url": "/static/images/herbs/牛膝.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Achyranthes_bidentata.jpg",
+    "page_title": "Achyranthes bidentata",
+    "page_url": "https://en.wikipedia.org/wiki/Achyranthes_bidentata",
+    "source_site": "en.wikipedia.org"
+  },
+  "狗脊": {
+    "image_url": "/static/images/herbs/狗脊.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Rhizome_of_Scythian_Lamb.jpg/960px-Rhizome_of_Scythian_Lamb.jpg",
+    "page_title": "狗脊",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%8B%97%E8%84%8A",
+    "source_site": "zh.wikipedia.org"
+  },
+  "独活": {
+    "image_url": "/static/images/herbs/独活.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/%E6%A4%8D%E7%89%A9%E5%90%8D%E5%AF%A6%E5%9C%96%E8%80%83%C2%B7%E7%8D%A8%E6%B4%BB.jpg",
+    "page_title": "独活",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%8B%AC%E6%B4%BB",
+    "source_site": "zh.wikipedia.org"
+  },
+  "猪苓": {
+    "image_url": "/static/images/herbs/猪苓.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Polyporus_umbellatus.jpg/960px-Polyporus_umbellatus.jpg",
+    "page_title": "Polyporus umbellatus.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Polyporus_umbellatus.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "玄参": {
+    "image_url": "/static/images/herbs/玄参.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Scrophularia_ningpoensis_Kew.jpg/960px-Scrophularia_ningpoensis_Kew.jpg",
+    "page_title": "Scrophularia ningpoensis",
+    "page_url": "https://en.wikipedia.org/wiki/Scrophularia_ningpoensis",
+    "source_site": "en.wikipedia.org"
+  },
+  "玉竹": {
+    "image_url": "/static/images/herbs/玉竹.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Angular_solomons-seal_Polygonatum_odoratum.jpg/960px-Angular_solomons-seal_Polygonatum_odoratum.jpg",
+    "page_title": "玉竹",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%8E%89%E7%AB%B9",
+    "source_site": "zh.wikipedia.org"
+  },
+  "王不留行": {
+    "image_url": "/static/images/herbs/王不留行.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Illustration_Vaccaria_hispanica0.jpg/960px-Illustration_Vaccaria_hispanica0.jpg",
+    "page_title": "西班牙王不留行",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E7%8E%8B%E4%B8%8D%E7%95%99%E8%A1%8C",
+    "source_site": "zh.wikipedia.org"
+  },
+  "玫瑰花": {
+    "image_url": "/static/images/herbs/玫瑰花.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rosa_rugosa_RF.jpg/960px-Rosa_rugosa_RF.jpg",
+    "page_title": "Rosa rugosa RF.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Rosa_rugosa_RF.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "白及": {
+    "image_url": "/static/images/herbs/白及.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Bletilla_formosana_flower.JPG/960px-Bletilla_formosana_flower.JPG",
+    "page_title": "台湾白及",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E6%B9%BE%E7%99%BD%E5%8F%8A",
+    "source_site": "zh.wikipedia.org"
+  },
+  "白芷": {
+    "image_url": "/static/images/herbs/白芷.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Angelica_dahurica_%288855221294%29.jpg/960px-Angelica_dahurica_%288855221294%29.jpg",
+    "page_title": "白芷",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E8%8A%B7",
+    "source_site": "zh.wikipedia.org"
+  },
+  "白茅根": {
+    "image_url": "/static/images/herbs/白茅根.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/%E7%B5%B2%E8%8C%85_Imperata_koenigii_-%E9%A6%99%E6%B8%AF%E9%9D%92%E8%A1%A3%E6%B5%B7%E6%BF%B1%E5%85%AC%E5%9C%92_Tsing_Yi_Promenade%2C_Hong_Kong-_%289237450557%29.jpg/960px-%E7%B5%B2%E8%8C%85_Imperata_koenigii_-%E9%A6%99%E6%B8%AF%E9%9D%92%E8%A1%A3%E6%B5%B7%E6%BF%B1%E5%85%AC%E5%9C%92_Tsing_Yi_Promenade%2C_Hong_Kong-_%289237450557%29.jpg",
+    "page_title": "絲茅 Imperata koenigii -香港青衣海濱公園 Tsing Yi Promenade, Hong Kong- (9237450557).jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:%E7%B5%B2%E8%8C%85_Imperata_koenigii_-%E9%A6%99%E6%B8%AF%E9%9D%92%E8%A1%A3%E6%B5%B7%E6%BF%B1%E5%85%AC%E5%9C%92_Tsing_Yi_Promenade,_Hong_Kong-_(9237450557).jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "白薇": {
+    "image_url": "/static/images/herbs/白薇.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/%E3%83%95%E3%83%8A%E3%83%90%E3%83%A9%E3%82%BD%E3%82%A602_Vincetoxicum_atratum.JPG/960px-%E3%83%95%E3%83%8A%E3%83%90%E3%83%A9%E3%82%BD%E3%82%A602_Vincetoxicum_atratum.JPG",
+    "page_title": "白薇 (植物)",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E8%96%87_(%E6%A4%8D%E7%89%A9)",
+    "source_site": "zh.wikipedia.org"
+  },
+  "白鲜皮": {
+    "image_url": "/static/images/herbs/白鲜皮.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Dictamnus_dasycarpus_%28Rutaceae%29_%2834955848314%29.jpg/960px-Dictamnus_dasycarpus_%28Rutaceae%29_%2834955848314%29.jpg",
+    "page_title": "Dictamnus dasycarpus (Rutaceae) (34955848314).jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Dictamnus_dasycarpus_(Rutaceae)_(34955848314).jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "百合": {
+    "image_url": "/static/images/herbs/百合.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Glio_Lily1.jpg",
+    "page_title": "百合属",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%99%BE%E5%90%88%E5%B1%9E",
+    "source_site": "zh.wikipedia.org"
+  },
+  "益母草": {
+    "image_url": "/static/images/herbs/益母草.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Leonurus_japonicus_Blanco2.259-cropped.jpg",
+    "page_title": "益母草",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%9B%8A%E6%AF%8D%E8%8D%89",
+    "source_site": "zh.wikipedia.org"
+  },
+  "石斛": {
+    "image_url": "/static/images/herbs/石斛.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Dendrobium_nobile_%28BG_Zurich%29-01.JPG/960px-Dendrobium_nobile_%28BG_Zurich%29-01.JPG",
+    "page_title": "石斛",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%96%9B",
+    "source_site": "zh.wikipedia.org"
+  },
+  "石菖蒲": {
+    "image_url": "/static/images/herbs/石菖蒲.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Acorus_gramineus.jpg/960px-Acorus_gramineus.jpg",
+    "page_title": "石菖蒲",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E8%8F%96%E8%92%B2",
+    "source_site": "zh.wikipedia.org"
+  },
+  "紫石英": {
+    "image_url": "/static/images/herbs/紫石英.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/3192M-fluorite1.jpg/960px-3192M-fluorite1.jpg",
+    "page_title": "Fluorite",
+    "page_url": "https://en.wikipedia.org/wiki/Fluorite",
+    "source_site": "en.wikipedia.org"
+  },
+  "红景天": {
+    "image_url": "/static/images/herbs/红景天.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Transactions_and_proceedings_of_the_Botanical_Society_of_Edinburgh_%281891%29_%2814762136396%29.jpg/960px-Transactions_and_proceedings_of_the_Botanical_Society_of_Edinburgh_%281891%29_%2814762136396%29.jpg",
+    "page_title": "背药红景天",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%83%8C%E8%8D%AF%E7%BA%A2%E6%99%AF%E5%A4%A9",
+    "source_site": "zh.wikipedia.org"
+  },
+  "绞股蓝": {
+    "image_url": "/static/images/herbs/绞股蓝.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Kluse_-_Gynostemma_pentaphyllum_-_Jiaogulan_01_ies.jpg/960px-Kluse_-_Gynostemma_pentaphyllum_-_Jiaogulan_01_ies.jpg",
+    "page_title": "Gynostemma pentaphyllum",
+    "page_url": "https://en.wikipedia.org/wiki/Gynostemma_pentaphyllum",
+    "source_site": "en.wikipedia.org"
+  },
+  "肉豆蔻": {
+    "image_url": "/static/images/herbs/肉豆蔻.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Myristica_fragrans_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-097.jpg",
+    "page_title": "肉豆蔻",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%82%89%E8%B1%86%E8%94%BB",
+    "source_site": "zh.wikipedia.org"
+  },
+  "艾叶": {
+    "image_url": "/static/images/herbs/艾叶.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/%E8%8C%B6%E9%A9%AC%E5%8F%A4%E9%81%93%E8%89%BE%E5%8F%B6%E6%BB%A9%E7%A0%81%E5%A4%B4%E7%85%A7%E7%89%87.jpg/960px-%E8%8C%B6%E9%A9%AC%E5%8F%A4%E9%81%93%E8%89%BE%E5%8F%B6%E6%BB%A9%E7%A0%81%E5%A4%B4%E7%85%A7%E7%89%87.jpg",
+    "page_title": "茶马古道艾叶滩码头照片.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:%E8%8C%B6%E9%A9%AC%E5%8F%A4%E9%81%93%E8%89%BE%E5%8F%B6%E6%BB%A9%E7%A0%81%E5%A4%B4%E7%85%A7%E7%89%87.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "芥子": {
+    "image_url": "/static/images/herbs/芥子.png",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Mustard.png/960px-Mustard.png",
+    "page_title": "芥子",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%8A%A5%E5%AD%90",
+    "source_site": "zh.wikipedia.org"
+  },
+  "苏木": {
+    "image_url": "/static/images/herbs/苏木.png",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Caesalpinia_sappan_Blanco1.121.png/960px-Caesalpinia_sappan_Blanco1.121.png",
+    "page_title": "苏木 (植物)",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E6%9C%A8_(%E6%A4%8D%E7%89%A9)",
+    "source_site": "zh.wikipedia.org"
+  },
+  "茜草": {
+    "image_url": "/static/images/herbs/茜草.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Rubia_tinctorum_002.JPG/960px-Rubia_tinctorum_002.JPG",
+    "page_title": "Rubia",
+    "page_url": "https://en.wikipedia.org/wiki/Rubia",
+    "source_site": "en.wikipedia.org"
+  },
+  "茺蔚子": {
+    "image_url": "/static/images/herbs/茺蔚子.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Leonurus_japonicus%2C_Japan_2.jpg/960px-Leonurus_japonicus%2C_Japan_2.jpg",
+    "page_title": "Leonurus japonicus, Japan 2.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Leonurus_japonicus,_Japan_2.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "荆芥": {
+    "image_url": "/static/images/herbs/荆芥.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Schizonepeta_multifida_1.jpg",
+    "page_title": "Schizonepeta",
+    "page_url": "https://en.wikipedia.org/wiki/Schizonepeta",
+    "source_site": "en.wikipedia.org"
+  },
+  "荔枝核": {
+    "image_url": "/static/images/herbs/荔枝核.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/%E8%8D%94%E6%9E%9D_Litchi_chinensis_-%E9%A6%99%E6%B8%AF%E8%A5%BF%E8%B2%A2%E7%8D%85%E5%AD%90%E6%9C%83%E8%87%AA%E7%84%B6%E6%95%99%E8%82%B2%E4%B8%AD%E5%BF%83_Saikung%2C_Hong_Kong-_%289237445995%29.jpg",
+    "page_title": "荔枝 Litchi chinensis -香港西貢獅子會自然教育中心 Saikung, Hong Kong- (9237445995).jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:%E8%8D%94%E6%9E%9D_Litchi_chinensis_-%E9%A6%99%E6%B8%AF%E8%A5%BF%E8%B2%A2%E7%8D%85%E5%AD%90%E6%9C%83%E8%87%AA%E7%84%B6%E6%95%99%E8%82%B2%E4%B8%AD%E5%BF%83_Saikung,_Hong_Kong-_(9237445995).jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "荷叶": {
+    "image_url": "/static/images/herbs/荷叶.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Diphylleia_grayi_%28200607%29.jpg",
+    "page_title": "山荷叶属",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E8%8D%B7%E5%8F%B6%E5%B1%9E",
+    "source_site": "zh.wikipedia.org"
+  },
+  "莪术": {
+    "image_url": "/static/images/herbs/莪术.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Curcuma_zedoaria_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-048.jpg",
+    "page_title": "白莪术",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E8%8E%AA%E6%9C%AF",
+    "source_site": "zh.wikipedia.org"
+  },
+  "莲子": {
+    "image_url": "/static/images/herbs/莲子.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/DriedLotusSeeds.jpg",
+    "page_title": "Lotus seed",
+    "page_url": "https://en.wikipedia.org/wiki/Lotus_seed",
+    "source_site": "en.wikipedia.org"
+  },
+  "蒲公英": {
+    "image_url": "/static/images/herbs/蒲公英.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Head_to_Head_-_geograph.org.uk_-_409345.jpg",
+    "page_title": "蒲公英",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%92%B2%E5%85%AC%E8%8B%B1",
+    "source_site": "zh.wikipedia.org"
+  },
+  "蒺藜": {
+    "image_url": "/static/images/herbs/蒺藜.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Tribulus_terrestris_%28Family_Zygophyllaceae%29.jpg/960px-Tribulus_terrestris_%28Family_Zygophyllaceae%29.jpg",
+    "page_title": "蒺藜",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%92%BA%E8%97%9C",
+    "source_site": "zh.wikipedia.org"
+  },
+  "蚕沙": {
+    "image_url": "/static/images/herbs/蚕沙.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Silkworm_culture_%28IA_CAT87201564%29.pdf/page1-960px-Silkworm_culture_%28IA_CAT87201564%29.pdf.jpg",
+    "page_title": "Silkworm culture (IA CAT87201564).pdf",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Silkworm_culture_(IA_CAT87201564).pdf",
+    "source_site": "commons.wikimedia.org"
+  },
+  "补骨脂": {
+    "image_url": "/static/images/herbs/补骨脂.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Psoralea_corylifolia_-_Agri-Horticultural_Society_of_India_-_Alipore_-_Kolkata_2013-01-05_2279.JPG/960px-Psoralea_corylifolia_-_Agri-Horticultural_Society_of_India_-_Alipore_-_Kolkata_2013-01-05_2279.JPG",
+    "page_title": "补骨脂",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%A1%A5%E9%AA%A8%E8%84%82",
+    "source_site": "zh.wikipedia.org"
+  },
+  "覆盆子": {
+    "image_url": "/static/images/herbs/覆盆子.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Raspberries_%28Rubus_Idaeus%29.jpg",
+    "page_title": "覆盆子",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%A6%86%E7%9B%86%E5%AD%90",
+    "source_site": "zh.wikipedia.org"
+  },
+  "贯众": {
+    "image_url": "/static/images/herbs/贯众.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Dryopteris_crassirhizoma.JPG/960px-Dryopteris_crassirhizoma.JPG",
+    "page_title": "Dryopteris crassirhizoma",
+    "page_url": "https://en.wikipedia.org/wiki/Dryopteris_crassirhizoma",
+    "source_site": "en.wikipedia.org"
+  },
+  "路路通": {
+    "image_url": "/static/images/herbs/路路通.png",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Clipper_card.png",
+    "page_title": "路路通",
+    "page_url": "https://zh.wikipedia.org/wiki/%E8%B7%AF%E8%B7%AF%E9%80%9A",
+    "source_site": "zh.wikipedia.org"
+  },
+  "车前草": {
+    "image_url": "/static/images/herbs/车前草.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Plantago_asiatica.jpg/960px-Plantago_asiatica.jpg",
+    "page_title": "Plantago asiatica",
+    "page_url": "https://en.wikipedia.org/wiki/Plantago_asiatica",
+    "source_site": "en.wikipedia.org"
+  },
+  "连翘": {
+    "image_url": "/static/images/herbs/连翘.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Novelties_in_fruit_and_ornamental_trees_shrubs%2C_roses%2C_etc_%28IA_noveltiesinfruit1899moun%29.pdf/page1-960px-Novelties_in_fruit_and_ornamental_trees_shrubs%2C_roses%2C_etc_%28IA_noveltiesinfruit1899moun%29.pdf.jpg",
+    "page_title": "Novelties in fruit and ornamental trees shrubs, roses, etc (IA noveltiesinfruit1899moun).pdf",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Novelties_in_fruit_and_ornamental_trees_shrubs,_roses,_etc_(IA_noveltiesinfruit1899moun).pdf",
+    "source_site": "commons.wikimedia.org"
+  },
+  "郁金": {
+    "image_url": "/static/images/herbs/郁金.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Curcuma_aromatica.jpg/960px-Curcuma_aromatica.jpg",
+    "page_title": "郁金",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%83%81%E9%87%91",
+    "source_site": "zh.wikipedia.org"
+  },
+  "重楼": {
+    "image_url": "/static/images/herbs/重楼.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Paris_polyphylla_PICT6023.jpg",
+    "page_title": "Paris polyphylla",
+    "page_url": "https://en.wikipedia.org/wiki/Paris_polyphylla",
+    "source_site": "en.wikipedia.org"
+  },
+  "金樱子": {
+    "image_url": "/static/images/herbs/金樱子.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cherokee_rose.jpg",
+    "page_title": "金樱子",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%A8%B1%E5%AD%90",
+    "source_site": "zh.wikipedia.org"
+  },
+  "鳖甲": {
+    "image_url": "/static/images/herbs/鳖甲.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/%E9%B3%96%E7%94%B2.jpg",
+    "page_title": "鳖甲.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:%E9%B3%96%E7%94%B2.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "鸡血藤": {
+    "image_url": "/static/images/herbs/鸡血藤.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Spatholobus_stem_slices.jpg/960px-Spatholobus_stem_slices.jpg",
+    "page_title": "Spatholobus stem slices.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Spatholobus_stem_slices.jpg",
+    "source_site": "commons.wikimedia.org"
+  },
+  "鹿角霜": {
+    "image_url": "/static/images/herbs/鹿角霜.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/IMA_Objects_conservator_1.jpg/960px-IMA_Objects_conservator_1.jpg",
+    "page_title": "Conservation and restoration of bone, horn, and antler objects",
+    "page_url": "https://en.wikipedia.org/wiki/Conservation_and_restoration_of_bone,_horn,_and_antler_objects",
+    "source_site": "en.wikipedia.org"
+  },
+  "麦冬": {
+    "image_url": "/static/images/herbs/麦冬.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Ophiopogon_japonicus_%28fruits%29.jpg/960px-Ophiopogon_japonicus_%28fruits%29.jpg",
+    "page_title": "麦冬",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%BA%A6%E5%86%AC",
+    "source_site": "zh.wikipedia.org"
+  },
+  "麦芽": {
+    "image_url": "/static/images/herbs/麦芽.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Sjb_whiskey_malt.jpg",
+    "page_title": "麦芽",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%BA%A6%E8%8A%BD",
+    "source_site": "zh.wikipedia.org"
+  },
+  "黄精": {
+    "image_url": "/static/images/herbs/黄精.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Polygonatum_lasianthum.JPG/960px-Polygonatum_lasianthum.JPG",
+    "page_title": "黄精",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E7%B2%BE",
+    "source_site": "zh.wikipedia.org"
+  },
+  "黄连": {
+    "image_url": "/static/images/herbs/黄连.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/%E6%A4%8D%E7%89%A9%E5%90%8D%E5%AF%A6%E5%9C%96%E8%80%83%C2%B7%E9%BB%83%E9%80%A3.jpg",
+    "page_title": "黄连",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E8%BF%9E",
+    "source_site": "zh.wikipedia.org"
+  },
+  "龟甲": {
+    "image_url": "/static/images/herbs/龟甲.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/A_novel_non-sequencing_approach_for_rapid_authentication_of_Testudinis_Carapax_et_Plastrum_and_Trionycis_Carapax_by_species-specific_primers.pdf/page1-960px-A_novel_non-sequencing_approach_for_rapid_authentication_of_Testudinis_Carapax_et_Plastrum_and_Trionycis_Carapax_by_species-specific_primers.pdf.jpg",
+    "page_title": "A novel non-sequencing approach for rapid authentication of Testudinis Carapax et Plastrum and Trionycis Carapax by species-specific primers.pdf",
+    "page_url": "https://commons.wikimedia.org/wiki/File:A_novel_non-sequencing_approach_for_rapid_authentication_of_Testudinis_Carapax_et_Plastrum_and_Trionycis_Carapax_by_species-specific_primers.pdf",
+    "source_site": "commons.wikimedia.org"
+  },
+  "何首乌": {
+    "image_url": "/static/images/herbs/何首乌.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00555.jpg",
+    "page_title": "何首烏药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E4%BD%95%E9%A6%96%E4%B9%8C&lang=cht&sort=name_chi&herb_id=D00555",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "刘寄奴": {
+    "image_url": "/static/images/herbs/刘寄奴.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00875.jpg",
+    "page_title": "劉寄奴药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E5%88%98%E5%AF%84%E5%A5%B4&lang=cht&sort=name_chi&herb_id=D00875",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "半枝莲": {
+    "image_url": "/static/images/herbs/半枝莲.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00320.jpg",
+    "page_title": "半枝蓮药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E5%8D%8A%E6%9E%9D%E8%8E%B2&lang=cht&sort=name_chi&herb_id=D00320",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "南沙参": {
+    "image_url": "/static/images/herbs/南沙参.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00576.jpg",
+    "page_title": "南沙參药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E5%8D%97%E6%B2%99%E5%8F%82&lang=cht&sort=name_chi&herb_id=D00576",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "合欢花": {
+    "image_url": "/static/images/herbs/合欢花.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00513.jpg",
+    "page_title": "合歡花药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E5%90%88%E6%AC%A2%E8%8A%B1&lang=cht&sort=name_chi&herb_id=D00513",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "土鳖虫": {
+    "image_url": "/static/images/herbs/土鳖虫.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00881.jpg",
+    "page_title": "土鱉蟲药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E5%9C%9F%E9%B3%96%E8%99%AB&lang=cht&sort=name_chi&herb_id=D00881",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "地骨皮": {
+    "image_url": "/static/images/herbs/地骨皮.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00414.jpg",
+    "page_title": "地骨皮药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E5%9C%B0%E9%AA%A8%E7%9A%AE&lang=cht&sort=name_chi&herb_id=D00414",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "墨旱莲": {
+    "image_url": "/static/images/herbs/墨旱莲.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00574.jpg",
+    "page_title": "墨旱蓮药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E5%A2%A8%E6%97%B1%E8%8E%B2&lang=cht&sort=name_chi&herb_id=D00574",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "大腹皮": {
+    "image_url": "/static/images/herbs/大腹皮.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00627.jpg",
+    "page_title": "大腹皮药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E5%A4%A7%E8%85%B9%E7%9A%AE&lang=cht&sort=name_chi&herb_id=D00627",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "天花粉": {
+    "image_url": "/static/images/herbs/天花粉.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00399.jpg",
+    "page_title": "天花粉药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E5%A4%A9%E8%8A%B1%E7%B2%89&lang=cht&sort=name_chi&herb_id=D00399",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "姜黄": {
+    "image_url": "/static/images/herbs/姜黄.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Curcuma_domestica_Valet._%286254487764%29.jpg/960px-Curcuma_domestica_Valet._%286254487764%29.jpg",
+    "page_title": "姜黄属",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%A7%9C%E9%BB%84%E5%B1%9E",
+    "source_site": "zh.wikipedia.org"
+  },
+  "山银花": {
+    "image_url": "/static/images/herbs/山银花.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00812.jpg",
+    "page_title": "山銀花药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E5%B1%B1%E9%93%B6%E8%8A%B1&lang=cht&sort=name_chi&herb_id=D00812",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "川楝子": {
+    "image_url": "/static/images/herbs/川楝子.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00628.jpg",
+    "page_title": "川楝子药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E5%B7%9D%E6%A5%9D%E5%AD%90&lang=cht&sort=name_chi&herb_id=D00628",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "桑叶": {
+    "image_url": "/static/images/herbs/桑叶.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00395.jpg",
+    "page_title": "桑葉药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E6%A1%91%E5%8F%B6&lang=cht&sort=name_chi&herb_id=D00395",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "桑白皮": {
+    "image_url": "/static/images/herbs/桑白皮.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00592.jpg",
+    "page_title": "桑白皮药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E6%A1%91%E7%99%BD%E7%9A%AE&lang=cht&sort=name_chi&herb_id=D00592",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "槟榔": {
+    "image_url": "/static/images/herbs/槟榔.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00609.jpg",
+    "page_title": "檳榔药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E6%A7%9F%E6%A6%94&lang=cht&sort=name_chi&herb_id=D00609",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "沙苑子": {
+    "image_url": "/static/images/herbs/沙苑子.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00484.jpg",
+    "page_title": "沙苑子药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E6%B2%99%E8%8B%91%E5%AD%90&lang=cht&sort=name_chi&herb_id=D00484",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "淡竹叶": {
+    "image_url": "/static/images/herbs/淡竹叶.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00366.jpg",
+    "page_title": "淡竹葉药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E6%B7%A1%E7%AB%B9%E5%8F%B6&lang=cht&sort=name_chi&herb_id=D00366",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "白前": {
+    "image_url": "/static/images/herbs/白前.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00590.jpg",
+    "page_title": "白前药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E7%99%BD%E5%89%8D&lang=cht&sort=name_chi&herb_id=D00590",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "白扁豆": {
+    "image_url": "/static/images/herbs/白扁豆.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Leiden_University_Library_-_Seikei_Zusetsu_vol._18%2C_page_038_-_%E7%99%BD%E8%8A%B1%E7%A8%A8%E8%B1%86_-_Lablab_purpureus_%28L.%29_Sweet%2C_1804.jpg",
+    "page_title": "Lablab",
+    "page_url": "https://en.wikipedia.org/wiki/Lablab",
+    "source_site": "en.wikipedia.org"
+  },
+  "皂角刺": {
+    "image_url": "/static/images/herbs/皂角刺.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00604.jpg",
+    "page_title": "皂角刺药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E7%9A%82%E8%A7%92%E5%88%BA&lang=cht&sort=name_chi&herb_id=D00604",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "紫花地丁": {
+    "image_url": "/static/images/herbs/紫花地丁.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00869.jpg",
+    "page_title": "紫花地丁药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E7%B4%AB%E8%8A%B1%E5%9C%B0%E4%B8%81&lang=cht&sort=name_chi&herb_id=D00869",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "紫草": {
+    "image_url": "/static/images/herbs/紫草.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00761.jpg",
+    "page_title": "新疆紫草药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E7%B4%AB%E8%8D%89&lang=cht&sort=name_chi&herb_id=D00761",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "羌活": {
+    "image_url": "/static/images/herbs/羌活.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00385.jpg",
+    "page_title": "羌活药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E7%BE%8C%E6%B4%BB&lang=cht&sort=name_chi&herb_id=D00385",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "芡实": {
+    "image_url": "/static/images/herbs/芡实.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00560.jpg",
+    "page_title": "芡實药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E8%8A%A1%E5%AE%9E&lang=cht&sort=name_chi&herb_id=D00560",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "莱菔子": {
+    "image_url": "/static/images/herbs/莱菔子.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00611.jpg",
+    "page_title": "萊菔子药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E8%8E%B1%E8%8F%94%E5%AD%90&lang=cht&sort=name_chi&herb_id=D00611",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "葛根": {
+    "image_url": "/static/images/herbs/葛根.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00396.jpg",
+    "page_title": "葛根药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E8%91%9B%E6%A0%B9&lang=cht&sort=name_chi&herb_id=D00396",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "薏苡仁": {
+    "image_url": "/static/images/herbs/薏苡仁.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00668.jpg",
+    "page_title": "薏苡仁药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E8%96%8F%E8%8B%A1%E4%BB%81&lang=cht&sort=name_chi&herb_id=D00668",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "蛇床子": {
+    "image_url": "/static/images/herbs/蛇床子.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00554.jpg",
+    "page_title": "蛇床子药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E8%9B%87%E5%BA%8A%E5%AD%90&lang=cht&sort=name_chi&herb_id=D00554",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "败酱草": {
+    "image_url": "/static/images/herbs/败酱草.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00429.jpg",
+    "page_title": "敗醬草药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E8%B4%A5%E9%85%B1%E8%8D%89&lang=cht&sort=name_chi&herb_id=D00429",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "防风": {
+    "image_url": "/static/images/herbs/防风.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00382.jpg",
+    "page_title": "防風药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E9%98%B2%E9%A3%8E&lang=cht&sort=name_chi&herb_id=D00382",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "首乌藤": {
+    "image_url": "/static/images/herbs/首乌藤.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00505.jpg",
+    "page_title": "首烏藤药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E9%A6%96%E4%B9%8C%E8%97%A4&lang=cht&sort=name_chi&herb_id=D00505",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "香橼": {
+    "image_url": "/static/images/herbs/香橼.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00626.jpg",
+    "page_title": "香櫞药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E9%A6%99%E6%A9%BC&lang=cht&sort=name_chi&herb_id=D00626",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "鸡内金": {
+    "image_url": "/static/images/herbs/鸡内金.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00264.jpg",
+    "page_title": "雞內金药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E9%B8%A1%E5%86%85%E9%87%91&lang=cht&sort=name_chi&herb_id=D00264",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "鹿衔草": {
+    "image_url": "/static/images/herbs/鹿衔草.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00498.jpg",
+    "page_title": "鹿銜草药材标本",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?qry=%E9%B9%BF%E8%A1%94%E8%8D%89&lang=cht&sort=name_chi&herb_id=D00498",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "冬瓜皮": {
+    "image_url": "/static/images/herbs/冬瓜皮.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/%E5%86%AC%E7%93%9C%E6%9E%9C%E5%AF%A6.jpg/960px-%E5%86%AC%E7%93%9C%E6%9E%9C%E5%AF%A6.jpg",
+    "page_title": "冬瓜（冬瓜皮来源植物参考图）",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%86%AC%E7%93%9C",
+    "source_site": "zh.wikipedia.org"
+  },
+  "制何首乌": {
+    "image_url": "/static/images/herbs/制何首乌.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00555.jpg",
+    "page_title": "何首乌药材标本（制何首乌参考）",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?herb_id=D00555",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "枇杷叶": {
+    "image_url": "/static/images/herbs/枇杷叶.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Eriobotrya_japonica2.jpg/960px-Eriobotrya_japonica2.jpg",
+    "page_title": "枇杷（枇杷叶来源植物参考图）",
+    "page_url": "https://zh.wikipedia.org/wiki/%E6%9E%87%E6%9D%B7",
+    "source_site": "zh.wikipedia.org"
+  },
+  "石榴皮": {
+    "image_url": "/static/images/herbs/石榴皮.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Punica_granatum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-115.jpg",
+    "page_title": "石榴（石榴皮来源植物参考图）",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%A6%B4",
+    "source_site": "zh.wikipedia.org"
+  },
+  "糯稻根": {
+    "image_url": "/static/images/herbs/糯稻根.jpg",
+    "source_url": "https://koreantk.com/ktkp2014/medicine/image/M0000558/1200x1200/ratio/M0000558_101/jpg.image",
+    "page_title": "糯稻根药材图像",
+    "page_url": "https://koreantk.com/ktkp2014/medicine/medicine-view.view?medCd=M0000558",
+    "source_site": "Korean Traditional Knowledge Portal"
+  },
+  "胆南星": {
+    "image_url": "/static/images/herbs/胆南星.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Arisaema_heterophyllum%2C_RBGE_2010.jpg/960px-Arisaema_heterophyllum%2C_RBGE_2010.jpg",
+    "page_title": "天南星（胆南星来源药材参考图）",
+    "page_url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%8D%97%E6%98%9F",
+    "source_site": "zh.wikipedia.org"
+  },
+  "苦杏仁": {
+    "image_url": "/static/images/herbs/苦杏仁.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Apricot_kernel_in_bowl.jpg/960px-Apricot_kernel_in_bowl.jpg",
+    "page_title": "杏仁（苦杏仁参考图）",
+    "page_url": "https://zh.wikipedia.org/wiki/%E6%9D%8F%E4%BB%81",
+    "source_site": "zh.wikipedia.org"
+  },
+  "荆芥穗": {
+    "image_url": "/static/images/herbs/荆芥穗.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00387.jpg",
+    "page_title": "荆芥药材标本（荆芥穗参考）",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?herb_id=D00387",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "莲子心": {
+    "image_url": "/static/images/herbs/莲子心.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00514.jpg",
+    "page_title": "莲子药材标本（莲子心参考）",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?herb_id=D00514",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "青皮": {
+    "image_url": "/static/images/herbs/青皮.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/PRC_Xinhui_Mandarin_orange_peels_a.jpg",
+    "page_title": "柑橘果皮（青皮参考图）",
+    "page_url": "https://zh.wikipedia.org/wiki/%E9%99%B3%E7%9A%AE",
+    "source_site": "zh.wikipedia.org"
+  },
+  "麻黄根": {
+    "image_url": "/static/images/herbs/麻黄根.jpg",
+    "source_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/images/d00386.jpg",
+    "page_title": "麻黄药材标本（麻黄根参考）",
+    "page_url": "https://sys01.lib.hkbu.edu.hk/cmed/cmsd/detail.php?herb_id=D00386",
+    "source_site": "香港浸会大学中药标本数据库"
+  },
+  "炮姜": {
+    "image_url": "/static/images/herbs/炮姜.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Ginger_rhizome.jpg/960px-Ginger_rhizome.jpg",
+    "page_title": "炮姜（姜根参考图）",
+    "page_url": "https://zh.wikipedia.org/wiki/%E7%94%9F%E8%96%91",
+    "source_site": "zh.wikipedia.org"
+  },
+  "龙血竭": {
+    "image_url": "/static/images/herbs/龙血竭.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Dragon%27s_blood_%28Daemomorops_draco%29.jpg",
+    "page_title": "Dragon's blood (Daemomorops draco)",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Dragon%27s_blood_(Daemomorops_draco).jpg",
+    "source_site": "commons.wikimedia.org"
+  }
+}

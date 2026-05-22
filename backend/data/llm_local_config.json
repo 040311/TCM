@@ -1,0 +1,8 @@
+{
+  "provider": "xiaomi-mimo",
+  "enabled": true,
+  "model": "mimo-v2.5-pro",
+  "baseUrl": "https://api.xiaomimimo.com/v1",
+  "apiKeyName": "1379ljz+",
+  "apiKey": "sk-c96dn6r077emgbz1hrssrt64gkkg52w94oel855wtghk0wd6"
+}

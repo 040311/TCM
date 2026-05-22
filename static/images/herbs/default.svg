@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-label="知识名片占位图">
+  <rect width="640" height="420" fill="#eef5f2"/>
+  <circle cx="320" cy="164" r="72" fill="#196b5f" opacity="0.16"/>
+  <path d="M319 104c-29 35-48 68-48 100 0 31 21 56 49 56s49-25 49-56c0-32-20-65-50-100Z" fill="#196b5f" opacity="0.55"/>
+  <path d="M320 242c28-33 70-47 125-42-25 46-62 70-113 70h-12v-28Z" fill="#c15c45" opacity="0.45"/>
+  <text x="320" y="332" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="28" fill="#196b5f" font-weight="700">知识名片</text>
+  <text x="320" y="366" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" fill="#697586">中药图片可继续运行脚本补齐</text>
+</svg>

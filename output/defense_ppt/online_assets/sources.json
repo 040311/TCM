@@ -1,0 +1,82 @@
+[
+  {
+    "key": "tcm_herbs_landscape",
+    "title": "TCM herbs 3",
+    "page": "https://commons.wikimedia.org/wiki/File:TCM_herbs_3.jpg",
+    "local": "D:\\PythonProject\\bishe\\output\\defense_ppt\\online_assets\\tcm_herbs_landscape.jpg",
+    "size": [
+      1280,
+      720
+    ]
+  },
+  {
+    "key": "chinese_herbal_drugs",
+    "title": "A Bag Chinese herbal drugs and Chinese candies",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Bag_Chinese_herbal_drugs_and_Chinese_candies.jpg",
+    "local": "D:\\PythonProject\\bishe\\output\\defense_ppt\\online_assets\\chinese_herbal_drugs.jpg",
+    "size": [
+      1280,
+      853
+    ]
+  },
+  {
+    "key": "hospital_data_entry",
+    "title": "A technician enters data into a computer at Gorgas Army Hospital",
+    "page": "https://commons.wikimedia.org/wiki/File:A_technician_enters_data_into_a_computer_at_Gorgas_Army_Hospital_-_DPLA_-_2300987e22c18aeeb904c6c80c26a36e.jpeg",
+    "local": "D:\\PythonProject\\bishe\\output\\defense_ppt\\online_assets\\hospital_data_entry.jpg",
+    "size": [
+      1280,
+      856
+    ]
+  },
+  {
+    "key": "network_visualization",
+    "title": "Network Visualization",
+    "page": "https://commons.wikimedia.org/wiki/File:Network_Visualization.png",
+    "local": "D:\\PythonProject\\bishe\\output\\defense_ppt\\online_assets\\network_visualization.png",
+    "size": [
+      1280,
+      853
+    ]
+  },
+  {
+    "key": "medical_knowledge_graph",
+    "title": "Medical knowledge graph visualization",
+    "page": "https://commons.wikimedia.org/wiki/File:Medical_knowledge_graph_visualization_of_disease,_symptom,_drug,_category,_and_treatment.png",
+    "local": "D:\\PythonProject\\bishe\\output\\defense_ppt\\online_assets\\medical_knowledge_graph.png",
+    "size": [
+      649,
+      505
+    ]
+  },
+  {
+    "key": "open_knowledge_visualization",
+    "title": "Creation of data-driven infographics course, WikiGraphers",
+    "page": "https://commons.wikimedia.org/wiki/File:Creation_of_data-driven_infographics_course,_WikiGraphers._Visualizing_Open_Knowledge_Project.jpg",
+    "local": "D:\\PythonProject\\bishe\\output\\defense_ppt\\online_assets\\open_knowledge_visualization.jpg",
+    "size": [
+      1280,
+      854
+    ]
+  },
+  {
+    "key": "tcm_lecture_hall",
+    "title": "Lecture hall 2, Henan University of Chinese Medicine",
+    "page": "https://commons.wikimedia.org/wiki/File:Lecture_hall_2,_Henan_University_of_Chinese_Medicine.jpg",
+    "local": "D:\\PythonProject\\bishe\\output\\defense_ppt\\online_assets\\tcm_lecture_hall.jpg",
+    "size": [
+      1280,
+      960
+    ]
+  },
+  {
+    "key": "graduation_ceremony",
+    "title": "University officials at University of Indonesia Graduation Ceremony",
+    "page": "https://commons.wikimedia.org/wiki/File:University_officials_at_the_University_of_Indonesia_Graduation_Ceremony,_11_September_2025.jpg",
+    "local": "D:\\PythonProject\\bishe\\output\\defense_ppt\\online_assets\\graduation_ceremony.jpg",
+    "size": [
+      1280,
+      854
+    ]
+  }
+]

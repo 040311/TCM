@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中医妇科智能诊疗系统</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/select2-bootstrap-5-theme@1.3.0/dist/select2-bootstrap-5-theme.min.css" rel="stylesheet">
+    <link href="/static/css/style.css?v=20260520-graph-spacious" rel="stylesheet">
+</head>
+<body>
+<div id="wrapper" class="app-shell">
+    <aside id="sidebar-wrapper" class="sidebar">
+        <div class="brand-block">
+            <i class="fas fa-leaf"></i>
+            <div>
+                <div class="brand-title">中医妇科</div>
+                <div class="brand-subtitle">知识图谱诊疗系统</div>
+            </div>
+        </div>
+        <nav class="nav-stack">
+            <a href="#" class="nav-link-custom active" data-target="module-home">
+                <i class="fas fa-house"></i><span>工作台</span>
+            </a>
+            <a href="#" class="nav-link-custom" data-target="module-qa">
+                <i class="fas fa-stethoscope"></i><span>智能问答</span>
+            </a>
+            <a href="#" class="nav-link-custom" data-target="module-kg">
+                <i class="fas fa-project-diagram"></i><span>知识图谱</span>
+            </a>
+            <a href="#" class="nav-link-custom" data-target="module-collection">
+                <i class="fas fa-star"></i><span>总结收藏</span>
+            </a>
+        </nav>
+        <div class="sidebar-foot">
+            <span class="status-dot"></span>
+            本地知识库
+        </div>
+    </aside>
+
+    <main id="page-content-wrapper" class="content-area">
+        <section id="module-home" class="module-section">
+            <div class="page-heading">
+                <div>
+                    <p class="eyebrow">TCM Gynecology KG</p>
+                    <h1>中医妇科智能诊疗系统</h1>
+                </div>
+                <button class="icon-button" id="rebuild-db-btn" title="根据本地 CSV 重建数据库">
+                    <i class="fas fa-rotate"></i>
+                </button>
+            </div>
+
+            <div class="command-band">
+                <div>
+                    <h2>疾病 - 证型 - 方剂 - 中药</h2>
+                    <p>基于本地结构化诊疗样本、SQLite 三元组库与 Neo4j 图谱的辅助辨证工作台。</p>
+                </div>
+                <button class="primary-action" onclick="showModule('module-qa')">
+                    <i class="fas fa-comment-medical"></i>
+                    开始问答
+                </button>
+            </div>
+
+            <div class="stats-grid" id="stats-grid">
+                <div class="metric-tile"><span>诊疗样本</span><strong id="stat-records">--</strong></div>
+                <div class="metric-tile"><span>知识实体</span><strong id="stat-entities">--</strong></div>
+                <div class="metric-tile"><span>知识三元组</span><strong id="stat-triples">--</strong></div>
+                <div class="metric-tile"><span>收藏总结</span><strong id="stat-favorites">--</strong></div>
+            </div>
+
+            <div class="home-grid">
+                <button class="workflow-button" onclick="showModule('module-qa')">
+                    <i class="fas fa-brain"></i>
+                    <span>诊疗推理</span>
+                </button>
+                <button class="workflow-button" onclick="showModule('module-kg')">
+                    <i class="fas fa-circle-nodes"></i>
+                    <span>图谱浏览</span>
+                </button>
+                <button class="workflow-button" onclick="showModule('module-collection')">
+                    <i class="fas fa-bookmark"></i>
+                    <span>病例复盘</span>
+                </button>
+            </div>
+        </section>
+
+        <section id="module-qa" class="module-section" style="display:none;">
+            <div class="page-heading compact">
+                <div>
+                    <p class="eyebrow">Assistant</p>
+                    <h1>智能问答</h1>
+                </div>
+                <div class="segmented-control">
+                    <button class="mode-switch-btn active" id="btn-mode-reason" onclick="switchQAMode('reason')">
+                        <i class="fas fa-stethoscope"></i>诊疗推理
+                    </button>
+                    <button class="mode-switch-btn" id="btn-mode-search" onclick="switchQAMode('search')">
+                        <i class="fas fa-search"></i>知识检索
+                    </button>
+                </div>
+            </div>
+
+            <div id="qa-mode-reason" class="qa-workspace">
+                <section class="panel input-panel">
+                    <div class="agent-mode-row" id="agent-mode-row">
+                        <button type="button" class="agent-mode-btn active" data-mode="auto">
+                            <i class="fas fa-route"></i>自动
+                        </button>
+                        <button type="button" class="agent-mode-btn" data-mode="symptom_reasoning">
+                            <i class="fas fa-stethoscope"></i>症状辨证
+                        </button>
+                        <button type="button" class="agent-mode-btn" data-mode="disease_query">
+                            <i class="fas fa-list-ul"></i>疾病查询
+                        </button>
+                        <button type="button" class="agent-mode-btn" data-mode="formula_query">
+                            <i class="fas fa-prescription-bottle-medical"></i>方剂查询
+                        </button>
+                        <button type="button" class="agent-mode-btn" data-mode="herb_reverse">
+                            <i class="fas fa-seedling"></i>中药反查
+                        </button>
+                        <button type="button" class="agent-mode-btn" data-mode="comparison">
+                            <i class="fas fa-code-compare"></i>辨证对比
+                        </button>
+                    </div>
+
+                    <label class="field-label" for="patient-description-input">患者描述</label>
+                    <textarea id="patient-description-input" class="form-control clinical-textarea" rows="7" placeholder="例如：经前小腹胀痛，乳房胀痛，经血色紫暗有块，情绪郁闷，舌质紫暗，脉弦。"></textarea>
+
+                    <label class="field-label mt-3">症状</label>
+                    <select class="form-select select2-symptoms" multiple="multiple" style="width:100%"></select>
+
+                    <label class="field-label mt-3">舌脉</label>
+                    <select id="tongue-pulse-select" class="form-select select2-tongue-pulse" multiple="multiple" style="width:100%"></select>
+                    <input type="text" id="tongue-pulse-extra-input" class="form-control mt-2" placeholder="也可补充描述，例如：舌紫暗，脉弦">
+
+                    <div class="model-settings mt-3">
+                        <div class="setting-head">
+                            <span><i class="fas fa-robot"></i> 大模型</span>
+                            <label class="toggle-line">
+                                <input type="checkbox" id="use-llm-toggle" checked>
+                                启用
+                            </label>
+                        </div>
+                        <label class="field-label small-label" for="llm-model-input">模型</label>
+                        <input type="text" id="llm-model-input" class="form-control" value="mimo-v2.5-pro" list="llm-model-options">
+                        <datalist id="llm-model-options">
+                            <option value="mimo-v2.5-pro"></option>
+                            <option value="mimo-v2.5"></option>
+                            <option value="mimo-v2-pro"></option>
+                            <option value="gpt-4.1-mini"></option>
+                        </datalist>
+
+                        <label class="field-label small-label mt-2" for="llm-base-url-input">URL</label>
+                        <input type="text" id="llm-base-url-input" class="form-control" value="https://api.xiaomimimo.com/v1">
+
+                        <label class="field-label small-label mt-2" for="llm-api-key-input">Key</label>
+                        <input type="password" id="llm-api-key-input" class="form-control" placeholder="sk-...">
+                        <div class="key-status" id="llm-key-status"></div>
+                    </div>
+
+                    <div class="context-actions mt-3">
+                        <button type="button" class="secondary-action small-action" id="clear-qa-context-btn">
+                            <i class="fas fa-broom"></i>清空上下文
+                        </button>
+                    </div>
+
+                    <div class="qa-action-row mt-4">
+                        <button type="button" id="continue-qa-btn" class="primary-action">
+                            <i class="fas fa-comments"></i>
+                            继续问诊
+                        </button>
+                        <button type="button" id="final-qa-btn" class="secondary-action final-action">
+                            <i class="fas fa-file-medical"></i>
+                            生成最终推理
+                        </button>
+                    </div>
+
+                    <div class="recommendation-box" id="qa-recommendation-box"></div>
+                </section>
+
+                <section class="panel result-panel chat-panel">
+                    <div class="chat-panel-head">
+                        <div>
+                            <h2>长对话问答</h2>
+                            <p id="qa-history-meta">暂无历史对话</p>
+                        </div>
+                        <button type="button" class="secondary-action small-action" id="chat-clear-btn">
+                            <i class="fas fa-rotate-left"></i>重置
+                        </button>
+                    </div>
+                    <div id="reason-result-box" class="qa-chat-history empty-chat">
+                        <i class="fas fa-comments"></i>
+                        <h3>等待输入病例信息</h3>
+                        <p>可以连续补充问诊信息，系统会保留上下文并在最终推理时汇总。</p>
+                    </div>
+                    <div class="chat-composer">
+                        <div class="chat-composer-inner">
+                            <textarea id="qa-chat-input" class="form-control" rows="3" placeholder="继续补充患者表现、经期情况、疼痛性质、舌脉或追问答案..."></textarea>
+                        </div>
+                        <div class="chat-input-actions">
+                            <span class="chat-hint"><kbd>Enter</kbd> 发送 · <kbd>Shift</kbd>+<kbd>Enter</kbd> 换行</span>
+                            <div style="display:flex;gap:10px;">
+                                <button type="button" id="chat-final-btn" class="secondary-action final-action">
+                                    <i class="fas fa-file-medical"></i>生成最终推理
+                                </button>
+                                <button type="button" id="chat-continue-btn" class="primary-action">
+                                    <i class="fas fa-paper-plane"></i>发送
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div id="qa-mode-search" class="search-workspace" style="display:none;">
+                <section class="panel">
+                    <div class="search-line">
+                        <div class="input-icon">
+                            <i class="fas fa-magnifying-glass"></i>
+                            <input type="text" id="search-qa-input" class="form-control" placeholder="输入疾病、证型、方剂、中药或症状">
+                        </div>
+                        <button class="primary-action" id="search-qa-btn">
+                            <i class="fas fa-search"></i>
+                            查询
+                        </button>
+                    </div>
+                    <div class="filter-row">
+                        <span>范围</span>
+                        <label><input type="radio" name="searchType" value="all" checked> 全库</label>
+                        <label><input type="radio" name="searchType" value="疾病"> 疾病</label>
+                        <label><input type="radio" name="searchType" value="证型"> 证型</label>
+                        <label><input type="radio" name="searchType" value="舌脉"> 舌脉</label>
+                        <label><input type="radio" name="searchType" value="治法"> 治法</label>
+                        <label><input type="radio" name="searchType" value="方剂"> 方剂</label>
+                        <label><input type="radio" name="searchType" value="中药"> 中药</label>
+                        <span class="divider"></span>
+                        <label><input type="radio" name="matchMode" value="fuzzy" checked> 模糊</label>
+                        <label><input type="radio" name="matchMode" value="exact"> 精确</label>
+                    </div>
+                </section>
+                <section id="search-result-box" class="result-list empty-state">
+                    <i class="fas fa-keyboard"></i>
+                    <h3>输入关键词</h3>
+                </section>
+            </div>
+        </section>
+
+        <section id="module-kg" class="module-section graph-section" style="display:none;">
+            <div class="graph-loading">
+                <div class="spinner-border text-success mb-3" role="status"></div>
+                <p>知识图谱正在加载</p>
+            </div>
+        </section>
+
+        <section id="module-collection" class="module-section" style="display:none;">
+            <div class="page-heading compact">
+                <div>
+                    <p class="eyebrow">Favorites</p>
+                    <h1>总结收藏</h1>
+                </div>
+                <button class="icon-button" onclick="loadCollections()" title="刷新">
+                    <i class="fas fa-rotate"></i>
+                </button>
+            </div>
+            <div id="collection-list-box" class="collection-list empty-state">
+                <i class="fas fa-inbox"></i>
+                <h3>暂无收藏</h3>
+            </div>
+        </section>
+    </main>
+</div>
+
+<div class="modal fade" id="knowledgeCardModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content knowledge-card-modal">
+            <button type="button" class="btn-close knowledge-card-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            <div class="knowledge-card-media" id="knowledge-card-media">
+                <img id="knowledge-card-img" src="" alt="知识图片">
+                <div class="knowledge-card-placeholder" id="knowledge-card-placeholder">暂无图片</div>
+            </div>
+            <div class="knowledge-card-body">
+                <div class="knowledge-card-type" id="knowledge-card-type">知识点</div>
+                <h2 id="knowledge-card-title">详细介绍</h2>
+                <p id="knowledge-card-desc"></p>
+                <div class="knowledge-card-source" id="knowledge-card-source"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<script src="/static/js/main.js?v=20260520-qa-polish"></script>
+<script src="/static/js/graph_render.js?v=20260520-graph-spacious"></script>
+</body>
+</html>
