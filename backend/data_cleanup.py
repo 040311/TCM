@@ -504,10 +504,10 @@ def _clean_one_type(
     return renamed, merged, dropped
 
 
-def cleanup_database(*, log: bool = True) -> dict[str, dict[str, int]]:
+def cleanup_database(conn: sqlite3.Connection | None = None, *, log: bool = True) -> dict[str, dict[str, int]]:
     """Run all cleanup passes against the live SQLite database."""
     summary: dict[str, dict[str, int]] = {}
-    with database.get_connection() as conn:
+    with database.connection_scope(conn) as db:
         for entity_type, canonicaliser in (
             ("疾病", canonicalise_disease),
             ("中药", canonicalise_herb),
@@ -515,22 +515,22 @@ def cleanup_database(*, log: bool = True) -> dict[str, dict[str, int]]:
             ("方剂", canonicalise_formula),
         ):
             renamed, merged, dropped = _clean_one_type(
-                conn, entity_type=entity_type, canonicaliser=canonicaliser
+                db, entity_type=entity_type, canonicaliser=canonicaliser
             )
             summary[entity_type] = {
                 "renamed": renamed,
                 "merged": merged,
                 "dropped": dropped,
             }
-        conn.commit()
-        linked = link_formula_compositions(conn)
+        db.commit()
+        linked = link_formula_compositions(db)
         summary["formula_links"] = {"count": int(linked)}
-        record_updates = _normalise_diagnosis_records(conn)
+        record_updates = _normalise_diagnosis_records(db)
         summary["records_normalised"] = record_updates
-        orphans = database.prune_orphan_entities(conn)
+        orphans = database.prune_orphan_entities(db)
         summary["orphans_pruned"] = {"count": int(orphans)}
         if log:
-            database.log_operation(conn, "database.cleanup", summary)
+            database.log_operation(db, "database.cleanup", summary)
     return summary
 
 

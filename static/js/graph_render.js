@@ -3,6 +3,17 @@ let activeGraphFocusName = '';
 let activeGraphData = null;
 let graphResizeBound = false;
 
+function graphAuthHeaders() {
+    const token = localStorage.getItem('tcm-gyn-auth-token') || '';
+    return token ? { Authorization: `Bearer ${token}` } : {};
+}
+
+function graphFetch(url, options) {
+    const opts = options || {};
+    opts.headers = Object.assign({}, opts.headers || {}, graphAuthHeaders());
+    return fetch(url, opts);
+}
+
 function initTCMGraph() {
     const kgModule = document.getElementById('module-kg');
     if (!kgModule) return;
@@ -94,7 +105,7 @@ function loadFullGraph() {
     const chart = echarts.init(chartDom, null, { renderer: 'canvas' });
     window.tcmGraphChart = chart;
 
-    fetch('/api/graph/data')
+    graphFetch('/api/graph/data')
         .then(response => response.json())
         .then(res => {
             if (res.code === 200) {
@@ -114,9 +125,9 @@ function filterGraph(depth) {
         return;
     }
     activeGraphFocusName = name;
-    const queryDepth = depth || 2;
+    const queryDepth = depth || 3;
 
-    fetch(`/api/graph/filter/${encodeURIComponent(name)}?depth=${encodeURIComponent(queryDepth)}`)
+    graphFetch(`/api/graph/filter/${encodeURIComponent(name)}?depth=${encodeURIComponent(queryDepth)}`)
         .then(res => res.json())
         .then(res => {
             if (res.code === 200) {
@@ -351,7 +362,7 @@ function fetchExplanation(name) {
         showKnowledgeCard(name);
         return;
     }
-    fetch(`/api/explanation/${encodeURIComponent(name)}`)
+    graphFetch(`/api/explanation/${encodeURIComponent(name)}`)
         .then(res => res.json())
         .then(res => {
             if (res.code === 200) {

@@ -129,11 +129,24 @@ def build_projection(records: Iterable[Mapping[str, str]]) -> tuple[dict[tuple[s
     syndrome_therapy: Counter[tuple[str, str]] = Counter()
     therapy_formula: Counter[tuple[str, str]] = Counter()
     formula_herb: Counter[tuple[str, str]] = Counter()
+    exact_formula_herb: Counter[tuple[str, str]] = Counter()
 
     for record in records:
+        if is_user_manage_record(record):
+            add_exact_manage_record(
+                record,
+                disease_syndrome,
+                syndrome_symptom,
+                syndrome_tongue_pulse,
+                syndrome_therapy,
+                therapy_formula,
+                exact_formula_herb,
+            )
+            continue
+
         disease = canonical_disease(record.get("disease", ""))
         syndrome = canonical_syndrome(record.get("syndrome", ""))
-        if not disease or not syndrome:
+        if not disease or not syndrome or syndrome == "待辨证":
             continue
 
         if disease != UNKNOWN_DISEASE:
@@ -167,6 +180,7 @@ def build_projection(records: Iterable[Mapping[str, str]]) -> tuple[dict[tuple[s
     edges.extend(counter_to_edges(syndrome_therapy, "证型", "宜治法", "治法", per_source=4))
     edges.extend(counter_to_edges(therapy_formula, "治法", "用方剂", "方剂", per_source=8, min_weight=1))
     edges.extend(counter_to_edges(formula_herb, "方剂", "含中药", "中药", per_source=80, min_weight=2))
+    edges.extend(counter_to_edges(exact_formula_herb, "方剂", "含中药", "中药", per_source=80, min_weight=1))
 
     nodes: dict[tuple[str, str], GraphNode] = {}
     for edge in edges:
@@ -174,6 +188,42 @@ def build_projection(records: Iterable[Mapping[str, str]]) -> tuple[dict[tuple[s
             nodes.setdefault(key, GraphNode(key[1], key[0], describe_node(key[0], key[1])))
 
     return nodes, deduplicate_edges(edges)
+
+
+def is_user_manage_record(record: Mapping[str, str]) -> bool:
+    return str(record.get("source_type") or "").strip() == "user_manage"
+
+
+def add_exact_manage_record(
+    record: Mapping[str, str],
+    disease_syndrome: Counter[tuple[str, str]],
+    syndrome_symptom: Counter[tuple[str, str]],
+    syndrome_tongue_pulse: Counter[tuple[str, str]],
+    syndrome_therapy: Counter[tuple[str, str]],
+    therapy_formula: Counter[tuple[str, str]],
+    formula_herb: Counter[tuple[str, str]],
+) -> None:
+    """Preserve user-managed diagnostic chains exactly in the graph projection."""
+
+    disease = clean_text(record.get("disease", ""))
+    syndrome = clean_text(record.get("syndrome", ""))
+    therapy = clean_text(record.get("therapy", ""))
+    formula = clean_text(record.get("formula", ""))
+    if not disease or not syndrome:
+        return
+
+    disease_syndrome[(disease, syndrome)] += 1
+    for symptom in split_terms(record.get("symptoms_text", "")):
+        syndrome_symptom[(syndrome, symptom)] += 1
+    for item in split_terms(record.get("tongue_pulse_text", "")):
+        syndrome_tongue_pulse[(syndrome, item)] += 1
+    if therapy:
+        syndrome_therapy[(syndrome, therapy)] += 1
+    if therapy and formula:
+        therapy_formula[(therapy, formula)] += 1
+    if formula:
+        for herb in split_terms(record.get("herbs_text", "")):
+            formula_herb[(formula, herb)] += 1
 
 
 def counter_to_edges(

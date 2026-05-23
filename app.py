@@ -4,12 +4,14 @@ from __future__ import annotations
 import os
 from typing import Any
 
-from flask import Flask, jsonify, render_template, request
+from flask import Flask, g, jsonify, render_template, request
 
 from api import traditional_chinese_medicine
 from backend import database
+from backend.auth import auth_required, init_auth_app
 from backend.data_cleanup import cleanup_database
 from backend.knowledge_enrichment import TREATMENT_EXPLANATIONS, load_herb_image_manifest
+from backend.management import manage_bp
 from backend.qa_agent import (
     get_agent_workflow,
     get_llm_defaults,
@@ -27,18 +29,22 @@ except Exception:  # Neo4j is optional at app startup.
 app = Flask(__name__)
 app.secret_key = os.getenv("FLASK_SECRET_KEY", "tcm_gyn_2025")
 
-# Build/refresh the local relational store from the CSV and term dictionary.
-database.init_database(explanations=traditional_chinese_medicine)
-database.apply_knowledge_enrichment(TREATMENT_EXPLANATIONS, load_herb_image_manifest())
-cleanup_database()
+HERB_IMAGES = load_herb_image_manifest()
+init_auth_app(
+    app,
+    explanations=traditional_chinese_medicine,
+    treatment_explanations=TREATMENT_EXPLANATIONS,
+    herb_images=HERB_IMAGES,
+)
+app.register_blueprint(manage_bp)
 
 
 def api_ok(data: Any = None, msg: str = "success", code: int = 200):
-    return jsonify({"code": code, "msg": msg, "data": data})
+    return jsonify({"code": code, "msg": msg, "message": msg, "data": data})
 
 
 def api_error(msg: str, status: int = 500):
-    return jsonify({"code": status, "msg": msg}), status
+    return jsonify({"code": status, "msg": msg, "message": msg}), status
 
 
 def get_neo4j_graph():
@@ -59,8 +65,8 @@ def get_neo4j_graph():
 
 
 def get_home_stats() -> dict[str, int]:
-    stats = database.get_database_stats()
-    graph_data = neo4j_full_graph() or database.get_graph_data()
+    stats = database.get_database_stats(conn=g.user_db)
+    graph_data = database.get_graph_data(conn=g.user_db)
     if graph_data and graph_data.get("nodes"):
         stats["entities"] = len(graph_data.get("nodes", []))
         stats["triples"] = len(graph_data.get("links", []))
@@ -73,16 +79,18 @@ def index():
 
 
 @app.route("/api/explanation/<name>")
+@auth_required
 def get_explanation(name):
-    explanation = database.get_explanation(name) or traditional_chinese_medicine.get(name)
+    explanation = database.get_explanation(name, conn=g.user_db) or traditional_chinese_medicine.get(name)
     if not explanation:
         return api_error("未找到相关解释", 404)
     return api_ok(explanation)
 
 
 @app.route("/api/entity/detail/<name>")
+@auth_required
 def get_entity_detail(name):
-    detail = database.get_entity_detail(name)
+    detail = database.get_entity_detail(name, conn=g.user_db)
     if not detail:
         explanation = traditional_chinese_medicine.get(name)
         if not explanation:
@@ -100,67 +108,71 @@ def get_entity_detail(name):
 
 
 @app.route("/api/stats")
+@auth_required
 def get_stats():
     return api_ok(get_home_stats())
 
 
 @app.route("/api/symptoms")
+@auth_required
 def get_symptoms():
-    return api_ok(database.list_symptoms())
+    return api_ok(database.list_symptoms(conn=g.user_db))
 
 
 @app.route("/api/qa/options")
+@auth_required
 def qa_options():
-    return api_ok(get_qa_input_options())
+    return api_ok(get_qa_input_options(conn=g.user_db))
 
 
 @app.route("/api/qa/llm-defaults")
+@auth_required
 def qa_llm_defaults():
     return api_ok(get_llm_defaults())
 
 
 @app.route("/api/qa/recommendations")
+@auth_required
 def qa_recommendations():
     return api_ok(get_recommended_questions())
 
 
 @app.route("/api/qa/workflow")
+@auth_required
 def qa_workflow():
     return api_ok(get_agent_workflow())
 
 
 @app.route("/api/database/rebuild", methods=["POST"])
+@auth_required
 def rebuild_database():
-    database.init_database(rebuild=True, explanations=traditional_chinese_medicine)
-    database.apply_knowledge_enrichment(TREATMENT_EXPLANATIONS, load_herb_image_manifest())
-    cleanup_database()
+    database.init_database(rebuild=True, explanations=traditional_chinese_medicine, conn=g.user_db)
+    database.apply_knowledge_enrichment(TREATMENT_EXPLANATIONS, HERB_IMAGES, conn=g.user_db)
+    cleanup_database(conn=g.user_db)
     return api_ok(get_home_stats(), "数据库已根据本地 CSV 和名词解释重建")
 
 
 @app.route("/api/graph/data")
+@auth_required
 def get_graph_data():
-    neo4j_data = neo4j_full_graph()
-    if neo4j_data and neo4j_data["nodes"]:
-        return api_ok(neo4j_data)
-    sqlite_data = database.get_graph_data()
+    sqlite_data = database.get_graph_data(conn=g.user_db)
     if sqlite_data["nodes"]:
         return api_ok(sqlite_data, "已使用 SQLite 本地图谱数据")
     return api_error("暂无图谱数据，请先重建本地数据库。", 503)
 
 
 @app.route("/api/graph/filter/<name>")
+@auth_required
 def filter_graph_data(name):
     depth = request.args.get("depth", default=2, type=int)
-    sqlite_data = database.filter_graph_by_name(name, depth=max(1, min(depth, 3)))
+    sqlite_data = database.filter_graph_by_name(name, depth=max(1, min(depth, 3)), conn=g.user_db)
     if sqlite_data["nodes"]:
         return api_ok(sqlite_data, "已使用 SQLite 本地图谱数据")
-    neo4j_data = neo4j_filter_graph(name)
-    if neo4j_data and neo4j_data["nodes"]:
-        return api_ok(neo4j_data)
     return api_error(f"未找到「{name}」相关图谱数据", 404)
 
 
 @app.route("/api/qa/search", methods=["POST"])
+@auth_required
 def qa_search():
     payload = request.get_json(silent=True) or {}
     keyword = (payload.get("keyword") or "").strip()
@@ -171,13 +183,14 @@ def qa_search():
     if not keyword:
         return api_error("关键词不能为空", 400)
 
-    results = database.search_entities(keyword, search_type, match_mode)
+    results = database.search_entities(keyword, search_type, match_mode, conn=g.user_db)
     if not results:
         return api_error(f"未找到与「{keyword}」相关的知识点", 404)
     return api_ok(results)
 
 
 @app.route("/api/qa/agent", methods=["POST"])
+@auth_required
 def qa_agent():
     payload = request.get_json(silent=True) or {}
     user_description = (payload.get("question") or payload.get("userDescription") or "").strip()
@@ -205,11 +218,13 @@ def qa_agent():
         llm_config=llm_config,
         qa_mode=qa_mode,
         answer_mode=answer_mode,
+        conn=g.user_db,
     )
     return api_ok(result, "推理完成")
 
 
 @app.route("/api/qa/reason", methods=["POST"])
+@auth_required
 def qa_reason():
     """Backward-compatible endpoint for the old symptom-select reasoning UI."""
     payload = request.get_json(silent=True) or {}
@@ -218,7 +233,7 @@ def qa_reason():
     if not symptoms and not tongue_pulse:
         return api_error("请选择至少一个症状或填写舌脉信息", 400)
 
-    result = run_diagnosis_agent("", symptoms, tongue_pulse)
+    result = run_diagnosis_agent("", symptoms, tongue_pulse, conn=g.user_db)
     legacy_items = []
     for item in result["candidates"][:3]:
         legacy_items.append(
@@ -238,13 +253,14 @@ def qa_reason():
 
 
 @app.route("/api/collection/add", methods=["POST"])
+@auth_required
 def add_collection():
     payload = request.get_json(silent=True) or {}
     session_id = payload.get("sessionId") or payload.get("session_id")
     summary = payload.get("summary") or {}
 
     if session_id:
-        session = database.get_qa_session(int(session_id))
+        session = database.get_qa_session(int(session_id), conn=g.user_db)
         if not session:
             return api_error("问答记录不存在，无法收藏", 404)
         answer = session["answer"]
@@ -257,6 +273,7 @@ def add_collection():
             lifestyle_advice=summary.get("lifestyle_advice", ""),
             summary=summary,
             qa_session_id=int(session_id),
+            conn=g.user_db,
         )
         return api_ok({"id": favorite_id}, "收藏成功")
 
@@ -274,18 +291,21 @@ def add_collection():
         lifestyle_advice=summary.get("lifestyle_advice", ""),
         summary=summary,
         qa_session_id=None,
+        conn=g.user_db,
     )
     return api_ok({"id": favorite_id}, "收藏成功")
 
 
 @app.route("/api/collection/list")
+@auth_required
 def get_collections():
-    return api_ok(database.list_favorites(), "获取成功")
+    return api_ok(database.list_favorites(conn=g.user_db), "获取成功")
 
 
 @app.route("/api/collection/delete/<int:favorite_id>", methods=["DELETE"])
+@auth_required
 def delete_collection(favorite_id):
-    if not database.delete_favorite(favorite_id):
+    if not database.delete_favorite(favorite_id, conn=g.user_db):
         return api_error("收藏项不存在", 404)
     return api_ok({"id": favorite_id}, "删除成功")
 

@@ -14,6 +14,7 @@ import os
 import re
 import urllib.error
 import urllib.request
+import sqlite3
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from difflib import SequenceMatcher
@@ -75,6 +76,7 @@ def run_diagnosis_agent(
     llm_config: dict[str, Any] | None = None,
     qa_mode: str = "auto",
     answer_mode: str = "continue",
+    conn: sqlite3.Connection | None = None,
 ) -> dict[str, Any]:
     """Run the QA agent and persist a sanitized session result.
 
@@ -87,7 +89,7 @@ def run_diagnosis_agent(
     tongue_pulse = database.normalize_text(tongue_pulse)
     config = normalize_llm_config(llm_config, use_llm)
 
-    records = database.get_all_diagnosis_records()
+    records = database.get_all_diagnosis_records(conn=conn)
     conversation_history = trim_history_by_token_budget(history or [], MAX_CONTEXT_TOKENS)
     conversation_context = build_history_context(conversation_history)
     conversation_state = build_inquiry_state(conversation_history, user_description, symptoms, tongue_pulse, records)
@@ -171,7 +173,7 @@ def run_diagnosis_agent(
         "model": config.model if llm_used else "local-graphrag-rules",
         "workflow": get_agent_workflow(),
     }
-    session_id = database.save_qa_session(display_description, symptoms, tongue_pulse, response, llm_used)
+    session_id = database.save_qa_session(display_description, symptoms, tongue_pulse, response, llm_used, conn=conn)
     response["session_id"] = session_id
     return response
 
@@ -200,10 +202,10 @@ def get_llm_defaults() -> dict[str, Any]:
     }
 
 
-def get_qa_input_options() -> dict[str, Any]:
+def get_qa_input_options(conn: sqlite3.Connection | None = None) -> dict[str, Any]:
     """Return grouped, readable input options for the QA form."""
 
-    records = database.get_all_diagnosis_records()
+    records = database.get_all_diagnosis_records(conn=conn)
     aliases = load_ontology().get("symptom_aliases") or {}
     symptom_groups: dict[str, list[dict[str, str]]] = defaultdict(list)
     tongue_groups: dict[str, list[dict[str, str]]] = defaultdict(list)
@@ -280,10 +282,11 @@ def infer_candidates(
     symptoms: list[str],
     tongue_pulse: str,
     limit: int = 5,
+    conn: sqlite3.Connection | None = None,
 ) -> list[dict[str, Any]]:
     """Backward-compatible candidate inference API used by older endpoints."""
 
-    records = database.get_all_diagnosis_records()
+    records = database.get_all_diagnosis_records(conn=conn)
     route = classify_intent(" ".join([user_description, " ".join(symptoms), tongue_pulse]), records, "auto")
     return retrieve_multilayer(user_description, symptoms, tongue_pulse, records, route, limit=limit)["candidates"]
 
@@ -710,8 +713,15 @@ def retrieve_multilayer(
             scored.append(candidate)
 
     scored.sort(key=lambda item: (item["score"], item["vector_score"]), reverse=True)
+    scored = apply_unknown_syndrome_policy(scored)
     if not scored and records:
-        scored = [record_to_candidate(record) | {"score": 0, "match_level": "低", "match_percent": 0} for record in records[:limit]]
+        fallback_records = [record for record in records if database.normalize_text(record.get("syndrome")) != "待辨证"]
+        if not fallback_records:
+            fallback_records = records
+        scored = [
+            record_to_candidate(record) | {"score": 0, "match_level": "低", "match_percent": 0}
+            for record in fallback_records[:limit]
+        ]
 
     keyword_hits = sum(1 for item in scored if item.get("keyword_score", 0) > 0)
     return {
@@ -720,6 +730,15 @@ def retrieve_multilayer(
         "keyword_hits": keyword_hits,
         "graph_paths": [item.get("graph_path", []) for item in scored[: min(limit, 3)]],
     }
+
+
+def apply_unknown_syndrome_policy(scored: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Only surface “待辨证” candidates when no named syndrome candidate is available."""
+
+    named = [item for item in scored if database.normalize_text(item.get("syndrome")) != "待辨证"]
+    if named:
+        return named
+    return scored
 
 
 def match_knowledge_term(term: str, query: str, selected_terms: list[str], aliases: dict[str, list[str]]) -> dict[str, Any]:

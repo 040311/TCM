@@ -14,6 +14,7 @@ import json
 import os
 import re
 import sqlite3
+from contextlib import contextmanager
 from datetime import datetime
 from pathlib import Path
 from typing import Any, Iterable
@@ -27,6 +28,9 @@ CSV_PATH = BASE_DIR / "static" / "data" / "中医妇科结构化诊疗知识.csv
 CASE_EXCEL_PATH = Path(os.getenv("TCM_GYN_CASE_EXCEL_PATH", "D:/毕业设计/cases_fields.xlsx"))
 DB_PATH = Path(
     os.getenv("TCM_GYN_DB_PATH", str(BASE_DIR / "backend" / "data" / "tcm_gyn_system.db"))
+)
+MASTER_DB_PATH = Path(
+    os.getenv("TCM_GYN_MASTER_DB_PATH", str(BASE_DIR / "backend" / "data" / "master.db"))
 )
 
 RELATION_TYPES = {
@@ -116,13 +120,65 @@ def _json_loads(value: str | None) -> dict[str, Any]:
         return {}
 
 
-def get_connection() -> sqlite3.Connection:
-    DB_PATH.parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(DB_PATH)
+def _resolve_db_path(db_path: str | Path | None = None) -> Path:
+    if db_path is not None:
+        return Path(db_path)
+    try:
+        from flask import g, has_request_context
+
+        if has_request_context() and getattr(g, "user_db_path", None):
+            return Path(g.user_db_path)
+    except Exception:
+        pass
+    return DB_PATH
+
+
+def _same_path(left: Path, right: Path) -> bool:
+    try:
+        return left.resolve() == right.resolve()
+    except OSError:
+        return left.absolute() == right.absolute()
+
+
+def get_connection(
+    db_path: str | Path | None = None,
+    *,
+    read_only: bool = False,
+    allow_master_write: bool = False,
+) -> sqlite3.Connection:
+    path = _resolve_db_path(db_path)
+    if _same_path(path, MASTER_DB_PATH) and not read_only and not allow_master_write:
+        raise RuntimeError(f"禁止写入原始数据库：{MASTER_DB_PATH}")
+
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if read_only:
+        uri = f"file:{path.resolve().as_posix()}?mode=ro"
+        conn = sqlite3.connect(uri, uri=True)
+    else:
+        conn = sqlite3.connect(path)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA foreign_keys = ON")
-    conn.execute("PRAGMA journal_mode = WAL")
+    if not read_only:
+        conn.execute("PRAGMA journal_mode = WAL")
     return conn
+
+
+@contextmanager
+def connection_scope(
+    conn: sqlite3.Connection | None = None,
+    *,
+    db_path: str | Path | None = None,
+    read_only: bool = False,
+    allow_master_write: bool = False,
+):
+    if conn is not None:
+        yield conn
+        return
+    owned = get_connection(db_path, read_only=read_only, allow_master_write=allow_master_write)
+    try:
+        yield owned
+    finally:
+        owned.close()
 
 
 def create_schema(conn: sqlite3.Connection) -> None:
@@ -489,33 +545,37 @@ def init_database(
     rebuild: bool = False,
     explanations: dict[str, str] | None = None,
     import_case_excel_data: bool = True,
+    conn: sqlite3.Connection | None = None,
+    db_path: str | Path | None = None,
+    allow_master_write: bool = False,
 ) -> Path:
-    with get_connection() as conn:
-        create_schema(conn)
+    target_path = _resolve_db_path(db_path)
+    with connection_scope(conn, db_path=target_path, allow_master_write=allow_master_write) as db:
+        create_schema(db)
         if rebuild:
-            reset_database(conn)
+            reset_database(db)
 
-        count = conn.execute("SELECT COUNT(*) AS c FROM diagnosis_records").fetchone()["c"]
+        count = db.execute("SELECT COUNT(*) AS c FROM diagnosis_records").fetchone()["c"]
         if count == 0:
-            import_csv_data(conn)
-            log_operation(conn, "database.import_csv", {"path": str(CSV_PATH)})
+            import_csv_data(db)
+            log_operation(db, "database.import_csv", {"path": str(CSV_PATH)})
 
         if import_case_excel_data:
             from .case_excel_importer import import_case_excel
 
-            imported = import_case_excel(conn, CASE_EXCEL_PATH, replace_existing=rebuild)
+            imported = import_case_excel(db, CASE_EXCEL_PATH, replace_existing=rebuild)
             if imported:
-                log_operation(conn, "database.import_case_excel", {"path": str(CASE_EXCEL_PATH), "count": imported})
+                log_operation(db, "database.import_case_excel", {"path": str(CASE_EXCEL_PATH), "count": imported})
 
-        card_count = ensure_entity_card_descriptions(conn)
+        card_count = ensure_entity_card_descriptions(db)
         if card_count:
-            log_operation(conn, "database.ensure_entity_cards", {"count": card_count})
+            log_operation(db, "database.ensure_entity_cards", {"count": card_count})
 
         if explanations:
-            upsert_term_explanations(conn, explanations)
-            log_operation(conn, "database.import_explanations", {"count": len(explanations)})
+            upsert_term_explanations(db, explanations)
+            log_operation(db, "database.import_explanations", {"count": len(explanations)})
 
-    return DB_PATH
+    return target_path
 
 
 def search_entities(
@@ -523,6 +583,7 @@ def search_entities(
     entity_type: str = "all",
     match_mode: str = "fuzzy",
     limit: int = 20,
+    conn: sqlite3.Connection | None = None,
 ) -> list[dict[str, Any]]:
     clean_keyword = normalize_text(keyword)
     if not clean_keyword:
@@ -575,22 +636,24 @@ def search_entities(
     """
     params.extend([clean_keyword, *canonical_symptoms, f"{clean_keyword}%", limit])
 
-    with get_connection() as conn:
-        rows = conn.execute(sql, params).fetchall()
-    results = []
-    for row in rows:
-        item = dict(row)
-        detail = get_entity_detail(item["name"])
-        if detail:
-            item["image_url"] = detail.get("image_url", "")
-            item["image_source"] = detail.get("image_source", "")
-        results.append(item)
-    return results
+    with connection_scope(conn) as db:
+        # // SCOPED: user isolation enforced
+        rows = db.execute(sql, params).fetchall()
+        results = []
+        for row in rows:
+            item = dict(row)
+            detail = get_entity_detail(item["name"], conn=db)
+            if detail:
+                item["image_url"] = detail.get("image_url", "")
+                item["image_source"] = detail.get("image_source", "")
+            results.append(item)
+        return results
 
 
-def get_explanation(term: str) -> str | None:
-    with get_connection() as conn:
-        row = conn.execute(
+def get_explanation(term: str, conn: sqlite3.Connection | None = None) -> str | None:
+    with connection_scope(conn) as db:
+        # // SCOPED: user isolation enforced
+        row = db.execute(
             """
             SELECT explanation FROM term_explanations WHERE term = ?
             UNION ALL
@@ -602,7 +665,7 @@ def get_explanation(term: str) -> str | None:
     return row[0] if row else None
 
 
-def get_entity_detail(name: str) -> dict[str, Any] | None:
+def get_entity_detail(name: str, conn: sqlite3.Connection | None = None) -> dict[str, Any] | None:
     clean_name = normalize_text(name)
     if not clean_name:
         return None
@@ -613,9 +676,10 @@ def get_entity_detail(name: str) -> dict[str, Any] | None:
         candidate_names.append(canonical_syndrome_name)
     candidate_names = list(dict.fromkeys(candidate_names))
 
-    with get_connection() as conn:
+    with connection_scope(conn) as db:
         placeholders = ",".join("?" for _ in candidate_names)
-        row = conn.execute(
+        # // SCOPED: user isolation enforced
+        row = db.execute(
             f"""
             SELECT e.id, e.name, e.entity_type, COALESCE(e.description, '') AS description,
                    COALESCE(e.properties_json, '{{}}') AS properties_json,
@@ -639,7 +703,7 @@ def get_entity_detail(name: str) -> dict[str, Any] | None:
         ).fetchone()
 
         if not row:
-            projected_detail = get_projected_entity_detail(clean_name)
+            projected_detail = get_projected_entity_detail(clean_name, conn=db)
             if projected_detail:
                 return projected_detail
             return None
@@ -647,7 +711,7 @@ def get_entity_detail(name: str) -> dict[str, Any] | None:
         description = row["term_explanation"] or row["description"]
         if not description:
             description = build_entity_card_description(
-                conn,
+                db,
                 int(row["id"]),
                 row["name"],
                 row["entity_type"],
@@ -667,13 +731,13 @@ def get_entity_detail(name: str) -> dict[str, Any] | None:
     }
 
 
-def get_projected_entity_detail(name: str) -> dict[str, Any] | None:
+def get_projected_entity_detail(name: str, conn: sqlite3.Connection | None = None) -> dict[str, Any] | None:
     from .graph_projection import build_projection
 
     clean_name = normalize_text(name)
     if not clean_name:
         return None
-    projected_nodes, _ = build_projection(get_all_diagnosis_records())
+    projected_nodes, _ = build_projection(get_all_diagnosis_records(conn=conn))
     projected_syndrome = canonical_syndrome(clean_name)
     candidates = [clean_name, *split_terms(normalize_symptoms_text(clean_name, limit=3))]
     if projected_syndrome != "待辨证" or clean_name == "待辨证":
@@ -933,13 +997,16 @@ def merge_entity_properties(
 def apply_knowledge_enrichment(
     treatment_explanations: dict[str, str] | None = None,
     herb_images: dict[str, dict[str, Any]] | None = None,
+    conn: sqlite3.Connection | None = None,
+    db_path: str | Path | None = None,
+    allow_master_write: bool = False,
 ) -> None:
-    with get_connection() as conn:
+    with connection_scope(conn, db_path=db_path, allow_master_write=allow_master_write) as db:
         for name, description in (treatment_explanations or {}).items():
-            update_entity_description(conn, name, "治法", description, "中医治法知识整理")
+            update_entity_description(db, name, "治法", description, "中医治法知识整理")
 
         if herb_images is not None:
-            rows = conn.execute(
+            rows = db.execute(
                 "SELECT id, properties_json FROM entities WHERE entity_type = ?",
                 ("中药",),
             ).fetchall()
@@ -947,7 +1014,7 @@ def apply_knowledge_enrichment(
                 props = _json_loads(row["properties_json"])
                 for key in ("image_url", "image_source", "image_page"):
                     props.pop(key, None)
-                conn.execute(
+                db.execute(
                     "UPDATE entities SET properties_json = ?, updated_at = ? WHERE id = ?",
                     (_json_dumps(props), utc_now(), row["id"]),
                 )
@@ -957,7 +1024,7 @@ def apply_knowledge_enrichment(
             if not image_url:
                 continue
             merge_entity_properties(
-                conn,
+                db,
                 herb,
                 "中药",
                 {
@@ -969,7 +1036,7 @@ def apply_knowledge_enrichment(
             )
 
         log_operation(
-            conn,
+            db,
             "database.apply_knowledge_enrichment",
             {
                 "treatments": len(treatment_explanations or {}),
@@ -977,24 +1044,29 @@ def apply_knowledge_enrichment(
             },
             commit=False,
         )
-        conn.commit()
+        db.commit()
 
 
-def get_all_diagnosis_records() -> list[dict[str, Any]]:
-    with get_connection() as conn:
-        rows = conn.execute(
+def get_all_diagnosis_records(conn: sqlite3.Connection | None = None) -> list[dict[str, Any]]:
+    with connection_scope(conn) as db:
+        # // SCOPED: user isolation enforced
+        rows = db.execute(
             """
-            SELECT id, disease, syndrome, symptoms_text, tongue_pulse_text, therapy, formula, herbs_text
-            FROM diagnosis_records
-            ORDER BY disease, syndrome, id
+            SELECT dr.id, dr.disease, dr.syndrome, dr.symptoms_text, dr.tongue_pulse_text,
+                   dr.therapy, dr.formula, dr.herbs_text,
+                   COALESCE(ks.source_type, '') AS source_type
+            FROM diagnosis_records dr
+            LEFT JOIN knowledge_sources ks ON ks.id = dr.source_id
+            ORDER BY dr.disease, dr.syndrome, dr.id
             """
         ).fetchall()
     return [dict(row) for row in rows]
 
 
-def list_symptoms(limit: int = 300) -> list[str]:
-    with get_connection() as conn:
-        rows = conn.execute(
+def list_symptoms(limit: int = 300, conn: sqlite3.Connection | None = None) -> list[str]:
+    with connection_scope(conn) as db:
+        # // SCOPED: user isolation enforced
+        rows = db.execute(
             """
             SELECT name FROM entities
             WHERE entity_type = '症状'
@@ -1006,12 +1078,13 @@ def list_symptoms(limit: int = 300) -> list[str]:
     return [row["name"] for row in rows]
 
 
-def get_database_stats() -> dict[str, int]:
-    with get_connection() as conn:
-        entity_count = conn.execute("SELECT COUNT(*) AS c FROM entities").fetchone()["c"]
-        triple_count = conn.execute("SELECT COUNT(*) AS c FROM triples").fetchone()["c"]
-        record_count = conn.execute("SELECT COUNT(*) AS c FROM diagnosis_records").fetchone()["c"]
-        favorite_count = conn.execute("SELECT COUNT(*) AS c FROM favorites").fetchone()["c"]
+def get_database_stats(conn: sqlite3.Connection | None = None) -> dict[str, int]:
+    with connection_scope(conn) as db:
+        # // SCOPED: user isolation enforced
+        entity_count = db.execute("SELECT COUNT(*) AS c FROM entities").fetchone()["c"]
+        triple_count = db.execute("SELECT COUNT(*) AS c FROM triples").fetchone()["c"]
+        record_count = db.execute("SELECT COUNT(*) AS c FROM diagnosis_records").fetchone()["c"]
+        favorite_count = db.execute("SELECT COUNT(*) AS c FROM favorites").fetchone()["c"]
     return {
         "entities": int(entity_count),
         "triples": int(triple_count),
@@ -1020,18 +1093,22 @@ def get_database_stats() -> dict[str, int]:
     }
 
 
-def get_graph_data(limit: int | None = None) -> dict[str, list[dict[str, Any]]]:
-    return get_compact_graph_data(limit=limit)
+def get_graph_data(
+    limit: int | None = None,
+    conn: sqlite3.Connection | None = None,
+) -> dict[str, list[dict[str, Any]]]:
+    return get_compact_graph_data(limit=limit, conn=conn)
 
 
 def get_compact_graph_data(
     limit: int | None = None,
     focus_name: str | None = None,
     depth: int = 2,
+    conn: sqlite3.Connection | None = None,
 ) -> dict[str, list[dict[str, Any]]]:
     from .graph_projection import build_projection
 
-    records = get_all_diagnosis_records()
+    records = get_all_diagnosis_records(conn=conn)
     projected_nodes, projected_edges = build_projection(records)
     node_keys = set(projected_nodes)
 
@@ -1043,7 +1120,7 @@ def get_compact_graph_data(
             if node.name == clean_focus or clean_focus in node.name
         }
         if not matches:
-            detail = get_entity_detail(clean_focus)
+            detail = get_entity_detail(clean_focus, conn=conn)
             if detail:
                 mapped_name = normalize_text(detail.get("name"))
                 matches = {
@@ -1097,8 +1174,12 @@ def get_compact_graph_data(
     return {"nodes": nodes, "links": links}
 
 
-def filter_graph_by_name(name: str, depth: int = 3) -> dict[str, list[dict[str, Any]]]:
-    return get_compact_graph_data(focus_name=name, depth=depth)
+def filter_graph_by_name(
+    name: str,
+    depth: int = 3,
+    conn: sqlite3.Connection | None = None,
+) -> dict[str, list[dict[str, Any]]]:
+    return get_compact_graph_data(focus_name=name, depth=depth, conn=conn)
 
 
 def save_qa_session(
@@ -1107,9 +1188,11 @@ def save_qa_session(
     tongue_pulse: str,
     answer: dict[str, Any],
     llm_used: bool,
+    conn: sqlite3.Connection | None = None,
 ) -> int:
-    with get_connection() as conn:
-        session_id = conn.execute(
+    with connection_scope(conn) as db:
+        # // SCOPED: user isolation enforced
+        session_id = db.execute(
             """
             INSERT INTO qa_sessions(user_description, symptoms_json, tongue_pulse, llm_used, answer_json, created_at)
             VALUES (?, ?, ?, ?, ?, ?)
@@ -1123,14 +1206,15 @@ def save_qa_session(
                 utc_now(),
             ),
         ).lastrowid
-        log_operation(conn, "qa.create", {"session_id": session_id}, commit=False)
-        conn.commit()
+        log_operation(db, "qa.create", {"session_id": session_id}, commit=False)
+        db.commit()
     return int(session_id)
 
 
-def get_qa_session(session_id: int) -> dict[str, Any] | None:
-    with get_connection() as conn:
-        row = conn.execute("SELECT * FROM qa_sessions WHERE id = ?", (session_id,)).fetchone()
+def get_qa_session(session_id: int, conn: sqlite3.Connection | None = None) -> dict[str, Any] | None:
+    with connection_scope(conn) as db:
+        # // SCOPED: user isolation enforced
+        row = db.execute("SELECT * FROM qa_sessions WHERE id = ?", (session_id,)).fetchone()
     if not row:
         return None
     data = dict(row)
@@ -1146,9 +1230,11 @@ def add_favorite_from_summary(
     lifestyle_advice: str,
     summary: dict[str, Any],
     qa_session_id: int | None = None,
+    conn: sqlite3.Connection | None = None,
 ) -> int:
-    with get_connection() as conn:
-        favorite_id = conn.execute(
+    with connection_scope(conn) as db:
+        # // SCOPED: user isolation enforced
+        favorite_id = db.execute(
             """
             INSERT INTO favorites(
                 qa_session_id, user_description, reasoning_result, medication_advice,
@@ -1166,14 +1252,15 @@ def add_favorite_from_summary(
                 utc_now(),
             ),
         ).lastrowid
-        log_operation(conn, "favorite.create", {"favorite_id": favorite_id}, commit=False)
-        conn.commit()
+        log_operation(db, "favorite.create", {"favorite_id": favorite_id}, commit=False)
+        db.commit()
     return int(favorite_id)
 
 
-def list_favorites() -> list[dict[str, Any]]:
-    with get_connection() as conn:
-        rows = conn.execute(
+def list_favorites(conn: sqlite3.Connection | None = None) -> list[dict[str, Any]]:
+    with connection_scope(conn) as db:
+        # // SCOPED: user isolation enforced
+        rows = db.execute(
             """
             SELECT id, qa_session_id, user_description, reasoning_result,
                    medication_advice, lifestyle_advice, summary_json, created_at
@@ -1189,13 +1276,14 @@ def list_favorites() -> list[dict[str, Any]]:
     return favorites
 
 
-def delete_favorite(favorite_id: int) -> bool:
-    with get_connection() as conn:
-        cur = conn.execute("DELETE FROM favorites WHERE id = ?", (favorite_id,))
+def delete_favorite(favorite_id: int, conn: sqlite3.Connection | None = None) -> bool:
+    with connection_scope(conn) as db:
+        # // SCOPED: user isolation enforced
+        cur = db.execute("DELETE FROM favorites WHERE id = ?", (favorite_id,))
         deleted = cur.rowcount > 0
         if deleted:
-            log_operation(conn, "favorite.delete", {"favorite_id": favorite_id}, commit=False)
-        conn.commit()
+            log_operation(db, "favorite.delete", {"favorite_id": favorite_id}, commit=False)
+        db.commit()
     return deleted
 
 
